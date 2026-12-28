@@ -1,0 +1,18 @@
+import {adToBs,bsToAd,bs,data} from './calendar.js';
+
+for(const root of document.querySelectorAll('[data-publication-dates]')){
+ const ad=root.querySelector('[name="publicationDate"]'),nepali=root.querySelector('[name="publicationDateBS"]'),status=root.querySelector('[role="status"]'),picker=root.querySelector('.bs-picker'),year=root.querySelector('[data-bs-year]'),month=root.querySelector('[data-bs-month]'),grid=root.querySelector('.bs-calendar'),previous=root.querySelector('[data-bs-prev]'),next=root.querySelector('[data-bs-next]');
+ const names=['Baisakh','Jestha','Ashadh','Shrawan','Bhadra','Ashwin','Kartik','Mangsir','Poush','Magh','Falgun','Chaitra'];
+ for(let y=data.minYear;y<=data.maxYear;y++)year.add(new Option(String(y),String(y)));
+ names.forEach((name,i)=>month.add(new Option(`${i+1} — ${name}`,String(i+1))));
+ function position(){let date;try{date=bs(nepali.value);}catch{try{date=adToBs(new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kathmandu',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()));}catch{date=`${data.minYear}-01-01`;}}const [y,m]=date.split('-');year.value=String(Number(y));month.value=String(Number(m));}
+ function render(){const y=Number(year.value),m=Number(month.value),first=bsToAd(`${y}-${m}-1`),weekday=new Date(first+'T00:00:00Z').getUTCDay();grid.replaceChildren();for(const label of ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']){const day=document.createElement('span');day.textContent=label;day.className='bs-weekday';grid.append(day);}for(let i=0;i<weekday;i++)grid.append(document.createElement('span'));let selected='';try{selected=bs(nepali.value);}catch{}for(let d=1;d<=data.years[y][m-1];d++){const value=`${y}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}`,button=document.createElement('button');button.type='button';button.textContent=String(d);button.setAttribute('aria-label',`${d} ${names[m-1]} ${y} BS`);button.setAttribute('aria-pressed',String(selected===value));button.addEventListener('click',()=>{nepali.value=value;convert('bs');picker.open=false;nepali.focus();});grid.append(button);}previous.disabled=y===data.minYear&&m===1;next.disabled=y===data.maxYear&&m===12;}
+ function convert(source){ad.setCustomValidity('');nepali.setCustomValidity('');const input=source==='ad'?ad:nepali;try{if(input.value===''){ad.value='';nepali.value='';status.textContent='';return true;}if(source==='ad')nepali.value=adToBs(ad.value);else{nepali.value=bs(nepali.value);ad.value=bsToAd(nepali.value);}status.textContent=`${nepali.value} BS = ${ad.value} AD`;position();render();return true;}catch(error){input.setCustomValidity(error.message);status.textContent=error.message;return false;}}
+ let source='ad',dirty=false;
+ for(const [input,key] of [[ad,'ad'],[nepali,'bs']]){input.addEventListener('input',()=>{source=key;dirty=true;ad.setCustomValidity('');nepali.setCustomValidity('');});input.addEventListener('change',()=>{source=key;dirty=true;convert(key);});}
+ previous.addEventListener('click',()=>{let y=Number(year.value),m=Number(month.value)-1;if(m<1){y--;m=12;}year.value=String(y);month.value=String(m);render();});
+ next.addEventListener('click',()=>{let y=Number(year.value),m=Number(month.value)+1;if(m>12){y++;m=1;}year.value=String(y);month.value=String(m);render();});
+ year.addEventListener('change',render);month.addEventListener('change',render);picker.addEventListener('toggle',()=>{if(picker.open){position();render();}});
+ root.closest('form').addEventListener('submit',event=>{if(dirty&&!convert(source)){event.preventDefault();event.stopImmediatePropagation();(source==='ad'?ad:nepali).reportValidity();}},true);
+ position();render();picker.hidden=false;
+}

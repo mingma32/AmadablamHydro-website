@@ -1,0 +1,105 @@
+/* Shared typography for the public site and owner dashboard.
+   The two existing local fonts cover English and Nepali; no external font requests. */
+@font-face{font-family:Inter;src:url('/assets/fonts/inter-latin.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:'Noto Sans Devanagari';src:url('/assets/fonts/noto-devanagari.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+0900-097F,U+A8E0-A8FF,U+1CD0-1CFF,U+200C-200D}
+:root{
+ --amhl-font:Inter,'Noto Sans Devanagari',system-ui,sans-serif;
+ --amhl-text-body:clamp(1rem,.95rem + .12vw,1.0625rem);
+ --amhl-text-title:clamp(1.875rem,1.5rem + 1.15vw,2.5rem);
+ --amhl-text-section:clamp(1.5rem,1.2rem + .8vw,2rem);
+ --amhl-text-subtitle:clamp(1.25rem,1.1rem + .4vw,1.5rem);
+ --amhl-text-card:clamp(1.125rem,1.05rem + .2vw,1.25rem);
+ --amhl-text-small:.875rem;
+ --amhl-weight-body:400;--amhl-weight-medium:600;--amhl-weight-heading:650;
+ --amhl-leading-body:1.75;--amhl-leading-heading:1.25;
+ --amhl-space-1:.5rem;--amhl-space-2:1rem;--amhl-space-3:1.5rem;--amhl-space-4:2rem;
+ --amhl-section-space:clamp(1.75rem,1rem + 2vw,3rem);
+ --amhl-panel-line:#d6e5ec;--amhl-panel-radius:6px;--amhl-panel-shadow:0 2px 8px #102b4308;
+}
+body{font-family:var(--amhl-font)!important;font-size:var(--amhl-text-body);font-weight:var(--amhl-weight-body);line-height:var(--amhl-leading-body)}
+:is(h1,h2,h3,h4,h5,h6,p,li,blockquote,figcaption,dt,dd,label,button,input,select,textarea,summary),
+#main-content :is(h1,h2,h3,h4,h5,h6,p,li,span,a,strong,b,em,blockquote,figcaption,dt,dd,label,button,input,select,textarea,summary),
+.amhl-brand strong{font-family:var(--amhl-font)!important}
+:is(button,input,select,textarea,summary){letter-spacing:normal}
+:is(h1,h2,h3,h4,h5,h6){font-weight:var(--amhl-weight-heading);text-wrap:balance}
+#main-content :is(h1,h2,h3,h4,h5,h6){font-weight:var(--amhl-weight-heading)!important;line-height:var(--amhl-leading-heading)!important;letter-spacing:-.025em}
+#main-content h1:not(.amhl-visually-hidden){font-size:var(--amhl-text-title)!important;margin-top:0;margin-bottom:var(--amhl-space-4)}
+#main-content h2{font-size:var(--amhl-text-section)!important}
+#main-content h3{font-size:var(--amhl-text-subtitle)!important}
+#main-content h4{font-size:var(--amhl-text-card)!important}
+#main-content :is(h5,h6){font-size:1rem!important}
+#main-content :is(h1,h2,h3,h4,h5,h6) :is(span,strong,b,a){font-size:inherit!important;font-weight:inherit!important;line-height:inherit!important;letter-spacing:inherit}
+#main-content :is(p,li){line-height:var(--amhl-leading-body)}
+#main-content :is(strong,b){font-weight:var(--amhl-weight-medium)}
+#main-content .elementor-widget-text-editor{font-size:var(--amhl-text-body)!important;line-height:var(--amhl-leading-body)!important}
+#main-content .elementor-widget-text-editor :is(p,li){font-size:inherit!important;line-height:inherit!important}
+#main-content .elementor-widget-text-editor p{margin-bottom:var(--amhl-space-2)}
+#main-content .elementor-widget-text-editor p:last-child{margin-bottom:0}
+#main-content .elementor-widget-text-editor :is(p,li)>span{font-size:inherit!important;line-height:inherit!important}
+#main-content .cms-section>p{font-size:var(--amhl-text-body);max-width:78ch}
+#main-content .cms-section{padding-block:var(--amhl-section-space)}
+#main-content :is(.recovery-page-content,.cms-section)>h1{margin-bottom:var(--amhl-space-4)}
+#main-content .recovery-page-content:has(>h1:only-child)>h1{margin-bottom:0}
+#main-content :is(.amhl-faq-answer,.amhl-location,.cms-body){line-height:var(--amhl-leading-body)}
+#main-content .cms-body{max-width:78ch}
+#main-content .cms-body :is(h2,h3){margin:var(--amhl-space-4) 0 var(--amhl-space-2)}
+
+/* Heading roles remain distinct: report cards and names are not section titles. */
+#main-content :is(.cms-record h2,.cms-albums .amhl-album h2,.amhl-service-card h3){font-size:var(--amhl-text-card)!important;line-height:1.4!important;letter-spacing:-.015em}
+#main-content .cms-record h2{margin:12px 0 16px}
+#main-content .cms-record h2 a{display:block;color:inherit}
+#main-content .cms-record p{font-size:1rem;line-height:1.7}
+#main-content .cms-record .cms-date{font-size:var(--amhl-text-small)!important;line-height:1.6}
+#main-content .cms-meta{font-size:.8125rem;font-weight:var(--amhl-weight-medium);letter-spacing:.02em;line-height:1.5}
+#main-content .cms-link{font-size:var(--amhl-text-small);font-weight:var(--amhl-weight-medium);line-height:1.5}
+#main-content .cms-record{padding:clamp(20px,2vw,26px);border-radius:var(--amhl-panel-radius);border-color:var(--amhl-panel-line);border-top-color:var(--amhl-cyan);box-shadow:var(--amhl-panel-shadow)}
+#main-content .cms-albums .amhl-album h2{min-height:2.8em}
+#main-content .amhl-leader h2{font-size:1.0625rem!important;line-height:1.45!important;letter-spacing:-.01em;font-weight:var(--amhl-weight-medium)!important}
+#main-content .amhl-leader-role{font-size:1rem;line-height:1.6}
+#main-content .amhl-leadership-intro{font-size:var(--amhl-text-card);line-height:1.6;font-weight:var(--amhl-weight-medium);margin-bottom:40px}
+#main-content .amhl-leadership{padding-top:var(--amhl-section-space)}
+#main-content .amhl-leadership>h1{margin-bottom:var(--amhl-space-4)}
+#main-content .amhl-location .hotspot-title{font-size:var(--amhl-text-subtitle)!important}
+#main-content .amhl-map-section .amhl-allocation h3{font-size:var(--amhl-text-subtitle)!important}
+#main-content .amhl-map-section .amhl-map-guide h3{font-size:var(--amhl-text-subtitle)!important}
+#main-content .amhl-faq-item summary{font-size:clamp(1rem,.95rem + .2vw,1.125rem);font-weight:var(--amhl-weight-medium);line-height:1.55}
+
+/* Refine existing information panels without changing columns or hover colours. */
+#main-content .elementor-475 .elementor-widget-text-editor{padding:clamp(18px,2vw,28px)!important;border-color:var(--amhl-panel-line)!important;border-radius:var(--amhl-panel-radius)}
+#main-content .elementor-475 .elementor-widget-heading .elementor-heading-title:not(h1){font-size:var(--amhl-text-subtitle)!important}
+#main-content .elementor-3662 .cms-mission-text h2{font-size:var(--amhl-text-subtitle)!important;margin:24px 0 14px!important}
+#main-content .elementor-3662 .cms-mission-text p{font-weight:var(--amhl-weight-body)!important;line-height:var(--amhl-leading-body)!important}
+#main-content .elementor-480 .elementor-element-4f9b1b9{padding-top:var(--amhl-space-1)!important}
+#main-content .elementor-480 .elementor-element-512ba928{margin-block:var(--amhl-section-space)!important}
+#main-content .elementor-480 .elementor-element-7f80a93 :is(h2,h4){font-size:var(--amhl-text-card)!important;line-height:1.6!important;font-weight:var(--amhl-weight-medium)!important;letter-spacing:-.01em;margin-bottom:12px!important}
+#main-content .cms-contact-cards .elementor-icon-box-title{font-size:1.125rem!important;line-height:1.4!important}
+#main-content .cms-contact-cards .elementor-icon-box-description{font-size:.9375rem!important;line-height:1.7!important}
+#main-content .amhl-contact-form :is(input,textarea){font-size:1rem;line-height:1.6;border-radius:var(--amhl-panel-radius)}
+#main-content .amhl-contact-form button{font-size:1rem;font-weight:var(--amhl-weight-medium);line-height:1.5;border-radius:var(--amhl-panel-radius)}
+#main-content .cms-filter{font-size:var(--amhl-text-small);line-height:1.6;margin-bottom:var(--amhl-space-3)}
+#main-content .cms-filter :is(select,button){font-size:1rem;line-height:1.5;border-radius:var(--amhl-panel-radius)}
+
+.amhl-header .amhl-brand strong{font-weight:700;letter-spacing:-.025em}
+.amhl-header .amhl-brand small{font-size:.75rem;line-height:1.5;font-weight:500}
+.amhl-header .amhl-contact-strip{font-size:.75rem;line-height:1.5}
+.amhl-navigation-row nav>ul>li>a,.amhl-menu-group>summary{font-size:.875rem;line-height:1.5;font-weight:var(--amhl-weight-medium)}
+.amhl-menu-group>ul a{font-size:.875rem;line-height:1.5;font-weight:500}
+.amhl-footer{font-size:.9375rem;line-height:1.75}
+.amhl-footer h2{font-size:1.25rem;line-height:1.4;font-weight:var(--amhl-weight-medium);letter-spacing:-.015em;margin-bottom:18px}
+.amhl-footer :is(p,address,li,a){line-height:1.75}
+.amhl-copyright{font-size:.8125rem;line-height:1.7}
+.amhl-site-credit{font-size:.75rem;line-height:1.5}
+
+@media(max-width:800px){
+ .amhl-header .amhl-brand small{font-size:.6875rem;line-height:1.5}
+ .amhl-header .amhl-contact-strip{font-size:.75rem;gap:8px 14px}
+ .amhl-navigation-row nav>ul>li>a,.amhl-menu-group>summary{font-size:.9375rem;line-height:1.5}
+ #main-content .cms-albums .amhl-album h2{min-height:0}
+ #main-content .elementor-3662 .cms-mission-text{padding:20px!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* RTI content follows the same centred content bounds as its page heading. */
+#main-content .elementor-970 .elementor-element-94b1a51{width:min(1140px,calc(100% - 40px))!important;max-width:1140px!important;margin:0 auto!important;padding:0 10px var(--amhl-section-space)!important}
+#main-content .elementor-970 .elementor-element-51789bb{width:100%;text-align:left}
+#main-content .elementor-970 .elementor-element-51789bb p{margin:0}

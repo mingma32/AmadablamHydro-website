@@ -1,0 +1,192 @@
+{
+  "name": "Amadablam Mini Hydro Limited",
+  "tagline": "Clean Energy for Sustainable Development",
+  "email": "info@amadablamhydro.com.np",
+  "secondaryEmail": "amadablamhydro@gmail.com",
+  "phone": "+977-9852842344",
+  "secondaryPhone": "+977-9801842344",
+  "address": "Dhumbarahi Pipal Bot Chowk (Baraha Marg), Kathmandu-4, Nepal",
+  "hours": "10 AM – 5 PM, Sunday – Friday",
+  "canonicalOrigin": "https://amadablamhydro.com.np",
+  "brandImages": [
+    {
+      "src": "/media/2025/03/cropped-9032de18-0f2a-4b74-b0be-032e9a2d4464-removebg-preview-1.png",
+      "alt": "Amadablam Mini Hydro Limited"
+    },
+    {
+      "src": "/media/2025/08/nepal.icon-removebg-preview.png",
+      "alt": "Government of Nepal"
+    },
+    {
+      "src": "/media/2025/07/Screenshot_2025-07-22_122134-removebg-preview.png",
+      "alt": "Khumbu Pasang Lhamu Rural Municipality"
+    },
+    {
+      "src": "/media/2025/07/Screenshot_2025-07-22_122206-removebg-preview.png",
+      "alt": "Project partner"
+    },
+    {
+      "src": "/assets/branding/uk-international-development.png",
+      "alt": "UK International Development"
+    }
+  ],
+  "footerLinks": [
+    {
+      "label": "Alternative Energy Promotion Centre",
+      "href": "https://www.aepc.gov.np/"
+    },
+    {
+      "href": "https://moewri.gov.np/",
+      "label": "Ministry of Energy, Water Resources and Irrigation"
+    },
+    {
+      "href": "https://doed.gov.np/",
+      "label": "Department of Electricity Development"
+    },
+    {
+      "href": "https://janatakojalavidhyut.gov.np/",
+      "label": "Janatako Jalavidhyut Karyakram"
+    },
+    {
+      "href": "https://www.nea.org.np/",
+      "label": "Nepal Electricity Authority"
+    },
+    {
+      "href": "https://www.vucl.org/",
+      "label": "Vidhyut Utpadan Company Limited"
+    },
+    {
+      "href": "https://www.hidcl.org.np/",
+      "label": "Hydroelectricity Investment and Development Company Limited"
+    },
+    {
+      "href": "https://www.neaec.com.np/",
+      "label": "NEA Engineering Company Limited"
+    }
+  ],
+  "socialLinks": [
+    {
+      "href": "https://www.facebook.com/profile.php?id=61576214655327",
+      "label": "Facebook-f"
+    },
+    {
+      "href": "https://www.instagram.com/amadablamhydro/",
+      "label": "Instagram"
+    },
+    {
+      "href": "https://www.linkedin.com/company/amadablam-mini-hydro-limited/",
+      "label": "Linkedin"
+    }
+  ],
+  "menu": [
+    {
+      "label": "Home",
+      "href": "/",
+      "children": []
+    },
+    {
+      "label": "About Us",
+      "href": "/about-us/",
+      "children": [
+        {
+          "label": "Mission and Vision",
+          "href": "/mission-and-vision/"
+        },
+        {
+          "label": "At a Glance​",
+          "href": "/at-a-glance/"
+        },
+        {
+          "label": "Management Team",
+          "href": "/team-management/"
+        },
+        {
+          "label": "Board Director",
+          "href": "/board-director/"
+        }
+      ]
+    },
+    {
+      "label": "Projects",
+      "href": "/projects/",
+      "children": []
+    },
+    {
+      "label": "Notices",
+      "href": "/notices/",
+      "children": [
+        {
+          "label": "Company Notices",
+          "href": "/notices/"
+        },
+        {
+          "label": "News",
+          "href": "/news/"
+        },
+        {
+          "label": "Media Highlights",
+          "href": "/media-highlights/"
+        },
+        {
+          "label": "Vacancies",
+          "href": "/vacancies/"
+        },
+        {
+          "label": "IPO",
+          "href": "/ipo/"
+        }
+      ]
+    },
+    {
+      "label": "Project Progress",
+      "href": "/monthly-report/",
+      "children": [
+        {
+          "label": "Monthly Report",
+          "href": "/monthly-report/"
+        },
+        {
+          "label": "Quarterly  Report",
+          "href": "/quarterly-report/"
+        },
+        {
+          "label": "Annual Report",
+          "href": "/annual-report/"
+        }
+      ]
+    },
+    {
+      "label": "Law & Policy",
+      "href": "/law-policy/",
+      "children": [
+        {
+          "label": "Right to Information",
+          "href": "/rti/"
+        },
+        {
+          "label": "Government Policies",
+          "href": "/goverment-policies/"
+        },
+        {
+          "label": "Legal Framework",
+          "href": "/legal-framework/"
+        }
+      ]
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery/",
+      "children": []
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/",
+      "children": []
+    }
+  ],
+  "websiteCredit": {
+    "name": "Khumbu Nuru I. T. Services",
+    "href": "https://www.khamsangtrek.in/",
+    "logo": "/assets/branding/khumbu-nuru-it-logo.png"
+  }
+}

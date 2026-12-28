@@ -1,0 +1,9 @@
+{
+  "name": "processwire/processwire",
+  "version": "3.0.262",
+  "commit": "79f3ad8a3568e3dc8b4e6b196740e58655ad41f5",
+  "source": "https://github.com/processwire/processwire",
+  "license": "MPL-2.0",
+  "runtime": "PHP 8.4 / MariaDB; local stable core verified against official source; hosting compatibility pending",
+  "verifiedAt": "2026-12-27T18:54:02.224Z"
+}

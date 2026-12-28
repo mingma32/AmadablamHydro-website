@@ -1,0 +1,10 @@
+<?php declare(strict_types=1);
+namespace Amadablam;
+final class FooterBranding {
+ public static function year(?\DateTimeImmutable $date=null): string {return ($date??new \DateTimeImmutable('now'))->setTimezone(new \DateTimeZone('Asia/Kathmandu'))->format('Y');}
+ public static function refine(\DOMDocument $dom,\DOMXPath $xp): void {
+  foreach($xp->query('//*[contains(concat(" ",normalize-space(@class)," ")," amhl-copyright ")]') as $copyright){$text=$copyright->textContent;if(!preg_match('/©\s*\d{4}(.*)$/us',$text,$match))continue;while($copyright->firstChild)$copyright->removeChild($copyright->firstChild);$copyright->appendChild($dom->createTextNode('© '));$year=$dom->createElement('span',self::year());$year->setAttribute('class','amhl-current-year');$copyright->appendChild($year);$copyright->appendChild($dom->createTextNode($match[1]));}
+  $site=json_decode(file_get_contents(ROOT.'/src/site.json'),true,512,JSON_THROW_ON_ERROR);$credit=$site['websiteCredit']??null;if(!$credit)return;
+  foreach($xp->query('//footer[contains(concat(" ",normalize-space(@class)," ")," amhl-footer ")]') as $footer){foreach(iterator_to_array($xp->query('.//*[contains(concat(" ",normalize-space(@class)," ")," amhl-site-credit ")]',$footer)) as $old)$old->parentNode->removeChild($old);$block=$dom->createElement('div');$block->setAttribute('class','amhl-site-credit');$block->appendChild($dom->createElement('span','Website by'));$link=$dom->createElement('a');$link->setAttribute('class','amhl-provider-link');$link->setAttribute('href',$credit['href']);$link->setAttribute('target','_blank');$link->setAttribute('rel','noopener noreferrer');$img=$dom->createElement('img');$img->setAttribute('src',$credit['logo']);$img->setAttribute('alt',$credit['name'].' logo');$img->setAttribute('width','52');$img->setAttribute('height','36');$img->setAttribute('loading','lazy');$link->appendChild($img);$link->appendChild($dom->createElement('span',$credit['name']));$block->appendChild($link);$footer->appendChild($block);}
+ }
+}

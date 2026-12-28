@@ -1,0 +1,163 @@
+/* Small corrections to the existing design. Colours, fonts and page order stay inherited. */
+.amhl-social{display:flex;align-items:center;gap:9px}
+.amhl-social a{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:0 0 32px;line-height:1}
+.amhl-social a svg{display:block;width:17px;height:17px;fill:currentColor;overflow:visible}
+.amhl-social a:first-child svg{width:13px;height:18px}
+.amhl-social a:focus-visible{outline:2px solid var(--amhl-navy);outline-offset:3px}
+
+.recovery-page-content{padding:0}
+.cms-section{padding-top:36px;padding-bottom:36px}
+.cms-records{align-items:stretch}
+.cms-record h2{font-size:21px;line-height:1.4}
+.cms-record .cms-link{padding-top:12px}
+.cms-filter{flex-wrap:wrap;gap:12px}
+.cms-filter label{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.cms-filter select{margin-left:0;max-width:100%}
+.cms-albums .amhl-album{display:flex;flex-direction:column}
+.cms-albums .amhl-album h2{min-height:2.8em;line-height:1.4;display:flex;align-items:center}
+.cms-albums .amhl-album .cms-album-cover{margin-top:auto}
+
+/* Preserve the existing leadership rows, aligning full portraits and captions. */
+.amhl-person{align-items:center;gap:14px!important}
+:is(.elementor-161,.elementor-163) .elementor-widget-image{width:100%!important;max-width:220px!important;margin:0 auto!important;align-self:center}
+:is(.elementor-161,.elementor-163) .elementor-widget-image>.elementor-widget-container{width:100%;height:180px;display:flex;align-items:flex-end;justify-content:center;margin:0!important;padding:0!important}
+:is(.elementor-161,.elementor-163) .elementor-widget-image img{display:block!important;width:auto!important;max-width:100%!important;height:180px!important;object-fit:contain!important;object-position:center bottom}
+.amhl-person-caption{width:100%!important;max-width:100%!important;margin:0!important;padding:0 5px!important;text-align:center!important;font-size:16px!important;line-height:1.55!important}
+.amhl-person-caption :is(p,span,strong,b){font-size:inherit!important;line-height:inherit!important}
+.amhl-person-caption p{margin:0!important;text-align:center!important}
+.amhl-person-caption :is(strong,b){display:block;font-size:17px!important;font-weight:700;line-height:1.45!important;margin:0 0 5px}
+.amhl-person-caption br{display:none}
+.elementor-161 .elementor-element-040291b>.elementor-widget-container,.elementor-163 .elementor-element-7e3a000>.elementor-widget-container{height:220px}
+.elementor-161 .elementor-element-040291b img,.elementor-163 .elementor-element-7e3a000 img{height:220px!important}
+.elementor-161 .elementor-element-4c465df{font-size:20px!important;line-height:1.5!important}
+.elementor-161 .elementor-element-4c465df :is(p,span,strong){font-size:inherit!important;line-height:inherit!important}
+
+/* Keep the contact introduction intact and prevent its email clipping on phones. */
+.elementor-480 .elementor-element-7f80a93{min-width:0;width:100%;max-width:100%;padding:8px 0!important}
+.elementor-480 .elementor-element-7f80a93 :is(h2,h4){font-size:22px!important;line-height:1.65!important;margin:0 0 10px!important;overflow-wrap:anywhere;word-break:normal}
+.elementor-480 .elementor-element-7f80a93 :is(span,strong){font-size:inherit!important;line-height:inherit!important}
+.elementor-480 .elementor-element-4f9b1b9{padding-top:28px!important;padding-bottom:12px!important}
+.cms-contact-cards .elementor-icon-box-title{line-height:1.4!important}
+.cms-contact-cards .elementor-icon-box-description{overflow-wrap:anywhere}
+
+/* Give the existing information panels a comfortable, consistent reading inset. */
+.elementor-3688 .elementor-element-b89ba73{padding:20px!important}
+.elementor-3688 .elementor-element-4b01f77{font-size:17px!important;line-height:1.75!important;padding:18px!important}
+.elementor-3688 .elementor-element-4b01f77 :is(p,span,li){font-size:inherit!important;line-height:inherit!important}
+.elementor-3688 .elementor-element-4b01f77 :is(h2,h3){font-size:26px!important;line-height:1.35!important}
+.elementor-513 .elementor-widget-text-editor{font-size:18px!important;line-height:1.75!important}
+.elementor-513 .elementor-widget-text-editor :is(p,span){font-size:inherit!important;line-height:inherit!important;overflow-wrap:anywhere}
+.elementor-513 .elementor-widget-text-editor :is(h2,h3){font-size:25px!important;line-height:1.4!important}
+.amhl-footer-grid{gap:clamp(28px,4vw,55px)}
+.amhl-footer h2{font-size:22px;line-height:1.4;margin-bottom:18px}
+
+@media(max-width:800px){
+ .amhl-social{gap:10px}.amhl-social a{width:34px;height:34px;flex-basis:34px}
+ .recovery-page-content{padding:0}.cms-section{padding-top:28px;padding-bottom:28px}
+ .cms-albums .amhl-album h2{min-height:0;margin-bottom:14px}
+ .amhl-person{gap:14px!important}
+ :is(.elementor-161,.elementor-163) .elementor-widget-image>.elementor-widget-container{height:200px}
+ :is(.elementor-161,.elementor-163) .elementor-widget-image img{height:200px!important}
+ .amhl-person-caption{font-size:16px!important}
+ .amhl-person-caption :is(strong,b){font-size:18px!important}
+ .elementor-480 .elementor-element-7f80a93 :is(h2,h4){font-size:18px!important}
+ .elementor-3688 .elementor-element-b89ba73{padding:18px!important}
+ .elementor-513 .elementor-widget-text-editor{font-size:16px!important}
+ .amhl-footer-grid{gap:28px}
+}
+
+/* Contact symbols: consistent frames and a familiar handset direction. */
+.elementor-480 .elementor-icon-box-icon .elementor-icon{display:inline-flex;align-items:center;justify-content:center;font-size:24px!important;line-height:1}
+.elementor-480 .elementor-icon-box-icon svg{display:block;width:1em;height:1em;flex:none}
+.wpr-pc-wrapper .wpr-pc-btn{width:auto!important;min-width:0;min-height:48px;height:auto!important;padding:12px 17px!important;border-radius:6px!important;right:18px!important;bottom:calc(76px + env(safe-area-inset-bottom,0px))!important;max-width:calc(100vw - 36px);line-height:1.4}
+.wpr-pc-btn .wpr-pc-content{display:inline-flex!important;flex-direction:row!important;align-items:center;justify-content:center;gap:9px;width:auto!important;height:auto!important}
+.wpr-pc-btn .wpr-pc-btn-icon{display:inline-flex!important;align-items:center;justify-content:center;order:-1;width:18px!important;height:18px!important;flex:0 0 18px;margin:0!important;line-height:1}
+.wpr-pc-btn .wpr-pc-btn-icon svg{display:block;width:18px!important;height:18px!important;transform:scaleX(-1);transform-origin:center;fill:currentColor}
+.wpr-pc-btn .wpr-pc-text{font-size:15px!important;font-weight:650;line-height:1.4;white-space:nowrap}
+.wpr-pc-wrapper .wpr-pc-btn:focus-visible{outline:3px solid var(--amhl-navy);outline-offset:4px}
+@media(max-width:520px){.wpr-pc-wrapper .wpr-pc-btn{right:16px!important;padding:11px 15px!important}}
+
+/* Clearer distribution information, retaining the original map and figures. */
+.elementor-1281 .elementor-element-ca8f6e7 .elementor-heading-title{font-size:clamp(26px,3vw,34px)!important;line-height:1.35!important;max-width:920px;margin-inline:auto}
+.amhl-map-section{padding:12px 0 24px}
+.amhl-map-section .amhl-map-intro{max-width:none;margin:0 0 28px}
+.amhl-map-section .amhl-map-intro>p{font-size:18px;line-height:1.7;margin:0 0 22px;color:var(--amhl-navy);max-width:80ch}
+.amhl-allocation-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.amhl-allocation{padding:20px 17px;border:1px solid #d6e5ec;border-top:3px solid var(--amhl-cyan);border-radius:6px;background:#f5fafc;min-width:0}
+.amhl-map-section .amhl-allocation h3{font-size:24px;line-height:1.3;font-weight:700;color:var(--amhl-navy);margin:0 0 16px}
+.amhl-allocation ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.amhl-allocation li{display:flex;align-items:flex-start;gap:8px;font-size:15px;line-height:1.55!important;margin:0;overflow-wrap:anywhere}
+.amhl-allocation-symbol{flex:0 0 20px;text-align:center;font-size:16px;line-height:1.5}
+.amhl-map-guide{margin:28px 0 18px}
+.amhl-map-section .amhl-map-guide h3{font-size:23px;line-height:1.35;margin:0 0 7px;color:var(--amhl-navy)}
+.amhl-map-section .amhl-map-guide p{font-size:15px;line-height:1.65;color:#445766;margin:0}
+.amhl-map-layout{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:22px}
+.amhl-map-layout>div:first-child{min-width:0;border:1px solid #d6e5ec;border-radius:6px;padding:18px;background:#fff}
+.amhl-map-image{width:100%;max-width:710px}
+.amhl-map-image>img{height:auto}
+.amhl-map-point:focus-visible{outline:3px solid var(--amhl-navy);outline-offset:3px;z-index:2}
+.amhl-map-section .amhl-village-label{font-size:15px;font-weight:650;margin:20px 0 10px;color:var(--amhl-navy)}
+.amhl-location-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:0}
+.amhl-location-choice{display:flex;align-items:center;gap:7px;min-height:44px;text-align:left;line-height:1.4;padding:8px;font-size:13px;min-width:0}
+.amhl-choice-number{display:inline-flex;align-items:center;justify-content:center;flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:#fff;color:#164760;border:1px solid #8fcadf;font-size:11px;font-weight:700;line-height:1}
+.amhl-location-choice.is-active .amhl-choice-number{border-color:#fff}
+.amhl-location-choice:focus-visible{outline:3px solid var(--amhl-navy);outline-offset:2px}
+.amhl-location-panel{min-width:0;border:1px solid #d6e5ec;border-left:3px solid var(--amhl-cyan);border-radius:6px;padding:22px}
+.amhl-location .hotspot-title{font-size:26px;line-height:1.35;margin:0 0 16px;color:var(--amhl-navy)}
+.amhl-location p{font-size:16px;line-height:1.75;margin:16px 0 0}
+.amhl-location img{display:block;width:100%;height:auto;max-height:260px;object-fit:contain;border-radius:4px}
+@media(max-width:1000px){.amhl-allocation-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.amhl-map-section{padding:8px 5px 22px}.amhl-map-layout{grid-template-columns:1fr;gap:18px}.amhl-map-layout>div:first-child{padding:14px}.amhl-location-panel{padding:18px}.amhl-map-section .amhl-map-intro>p{font-size:17px}.amhl-map-section .amhl-allocation h3{font-size:22px}.amhl-allocation{padding:17px 14px}.amhl-map-guide{margin-top:24px}}
+@media(max-width:520px){.amhl-allocation-grid{grid-template-columns:1fr;gap:10px}.amhl-allocation{display:grid;grid-template-columns:68px minmax(0,1fr);gap:12px;padding:16px 12px}.amhl-map-section .amhl-allocation h3{margin:0;font-size:21px}.amhl-allocation li{font-size:14px}.amhl-location-choices{grid-template-columns:repeat(2,minmax(0,1fr))}.amhl-location-choice{font-size:13px}.amhl-map-guide h3{font-size:21px}.amhl-map-section .amhl-map-guide p{font-size:14px}}
+
+/* Keep the original centred leadership rows while allowing owner-managed profiles. */
+.amhl-leadership{width:min(1320px,calc(100% - 40px));margin:0 auto;padding:28px 0 48px;text-align:center;color:#000}
+.amhl-leadership>h1{font-size:clamp(29px,3vw,40px);line-height:1.25;letter-spacing:-.025em;margin:0 0 38px;font-weight:700;color:inherit}
+.amhl-leadership-intro{font-size:20px;line-height:1.5;font-weight:700;margin:0 auto 56px;max-width:900px}.amhl-leadership-intro p{margin:0}
+.amhl-leadership-group{margin:0 auto 48px}.amhl-leadership-group:last-child{margin-bottom:0}.amhl-leadership-lead,.amhl-leadership-support{display:flex;flex-wrap:wrap;justify-content:center;gap:36px}.amhl-leadership-lead .amhl-leader,.amhl-leadership-support .amhl-leader{width:min(100%,340px)}
+.amhl-leadership-members{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px}.amhl-leadership-management-team .amhl-leadership-members{grid-template-columns:repeat(6,minmax(0,1fr))}.amhl-leader{min-width:0;margin:0;text-align:center}.amhl-leader-portrait{height:180px;margin:0 0 14px;display:flex;align-items:flex-end;justify-content:center}.amhl-leader-portrait img{display:block;width:auto;max-width:100%;height:180px;object-fit:contain;object-position:center bottom}.amhl-leadership-lead .amhl-leader-portrait,.amhl-leadership-lead .amhl-leader-portrait img{height:220px}
+.amhl-leader h2{font-size:17px;line-height:1.45;font-weight:700;color:inherit;margin:0 0 5px}.amhl-leader-role{font-size:16px;line-height:1.55;margin:0}.amhl-leader-biography{font-size:15px;line-height:1.7;margin:12px auto 0;max-width:40ch}.amhl-leader-photo-pending{width:160px;height:180px;background:#f5fafc;border:1px solid #d6e5ec;display:flex;align-items:center;justify-content:center;font-size:14px;color:#526b78;padding:15px}.amhl-leadership-empty{margin:35px auto}
+@media(max-width:800px){.amhl-leadership{width:calc(100% - 30px);padding:24px 0 32px}.amhl-leadership>h1{margin-bottom:32px}.amhl-leadership-intro{font-size:18px;margin-bottom:38px}.amhl-leadership-members,.amhl-leadership-management-team .amhl-leadership-members{grid-template-columns:1fr;gap:36px}.amhl-leadership-group{margin-bottom:36px}.amhl-leader-portrait,.amhl-leader-portrait img{height:200px}.amhl-leader h2{font-size:18px}}
+
+.amhl-site-credit{display:flex;align-items:center;justify-content:center;gap:11px;flex-wrap:wrap;padding:0 20px 22px;font-size:12px;line-height:1.5;color:#dce6ee}.amhl-provider-link{display:inline-flex;align-items:center;gap:9px;border:1px solid #ffffff35;border-radius:6px;padding:7px 11px;color:inherit;text-decoration:none}.amhl-provider-link img{display:block;width:52px;height:36px;object-fit:contain;background:#fff;border-radius:3px;padding:3px}.amhl-provider-link span{font-weight:600}.amhl-provider-link:hover{background:#ffffff0c;border-color:#53dbf5}.amhl-provider-link:focus-visible{outline:2px solid #53dbf5;outline-offset:4px}@media(max-width:520px){.amhl-site-credit{gap:8px;font-size:12px}.amhl-provider-link{padding:6px 9px}}
+
+/* Page alignment review: shared reading bounds, original layouts retained. */
+:root{--amhl-content-width:1120px;--amhl-content-gutter:30px;--amhl-wide-content-width:1320px}
+#main-content .cms-section,#main-content .document-view{width:min(var(--amhl-content-width),calc(100% - 2 * var(--amhl-content-gutter)));max-width:var(--amhl-content-width)}
+#main-content .cms-section :is(.cms-records,.cms-albums){min-width:0}
+#main-content :is(.cms-record,.cms-album-cover,.amhl-album){min-width:0}
+#main-content .cms-contact-cards{width:min(var(--amhl-content-width),calc(100% - 2 * var(--amhl-content-gutter)))!important}
+#main-content .elementor-element:has(>.elementor-widget-html>.cms-office-map){width:min(var(--amhl-content-width),calc(100% - 2 * var(--amhl-content-gutter)))!important;max-width:var(--amhl-content-width)!important}
+
+/* Keep the policy text within the same bounds as its page heading. */
+#main-content .elementor-513 .elementor-element-a8113b8{width:min(1140px,calc(100% - 40px))!important;max-width:1140px!important;margin-inline:auto!important;padding:20px 10px!important}
+#main-content .elementor-513 .elementor-widget-text-editor{min-width:0;width:100%}
+#main-content .elementor-513 .elementor-widget-text-editor p{padding-inline:0!important}
+#main-content .elementor-966 .elementor-element-fb3f5d4{width:min(1160px,calc(100% - 20px))!important;margin-inline:auto!important;padding:0 10px!important}
+#main-content .elementor-966 .elementor-element-fb3f5d4>.e-con-inner{width:100%!important;max-width:100%!important;align-items:stretch}
+#main-content .elementor-966 .elementor-element-fb3f5d4 .elementor-widget-text-editor{padding:20px!important;min-width:0}
+#main-content .elementor-966 .elementor-widget-text-editor p{text-align:left!important}
+#main-content .elementor-966 .elementor-widget-text-editor p:first-of-type{text-align:center!important}
+
+/* Balance the existing Mission/Vision and Objectives columns symmetrically. */
+#main-content .elementor-3662 .elementor-element-649102b>.e-con-inner{display:grid!important;grid-template-columns:minmax(0,.42fr) minmax(0,.58fr);gap:24px;width:min(var(--amhl-wide-content-width),calc(100% - 20px))!important;max-width:var(--amhl-wide-content-width)!important;margin-inline:auto!important;align-items:start}
+#main-content .elementor-3662 .elementor-element-649102b>.e-con-inner>.e-con{width:auto!important;max-width:100%!important;min-width:0;margin:0!important}
+#main-content .elementor-3662 .cms-mission-text{width:100%!important;max-width:100%!important;min-width:0}
+
+/* Align the existing project and policy document links with their content. */
+#main-content :is(.elementor-475 .elementor-element-1ec44aa,.elementor-966 .elementor-element-51e092d){width:min(1140px,calc(100% - 40px))!important;max-width:1140px!important;margin-inline:auto!important;padding:12px 10px 24px!important}
+#main-content :is(.elementor-475 .elementor-element-1ec44aa,.elementor-966 .elementor-element-51e092d)>.e-con-inner{width:100%!important;max-width:100%!important;padding:0!important}
+@media(max-width:800px){#main-content .elementor-3662 .elementor-element-649102b>.e-con-inner{grid-template-columns:minmax(0,1fr);gap:12px}}
+
+#main-content .amhl-map-section{width:min(var(--amhl-content-width),100%);margin-inline:auto}
+@media(max-width:1160px){#main-content .amhl-map-section{padding-inline:20px}}
+
+/* Project introduction: preserve the original content below this panel. */
+#main-content .amhl-project-introduction{box-sizing:border-box;width:min(1120px,calc(100% - 60px));margin:0 auto 32px;padding:clamp(22px,3vw,36px);border:1px solid #d6e5ec;border-top:3px solid var(--amhl-cyan,#0bc3df);border-radius:6px;background:#f2fafc;color:var(--amhl-navy,#102b43);font-family:var(--amhl-font);line-height:1.85}
+#main-content .amhl-project-introduction p{max-width:88ch;margin:0 auto 18px;font-size:var(--amhl-text-body,1rem);line-height:1.85;text-align:left}
+#main-content .amhl-project-introduction p:first-child{font-size:clamp(1.1rem,1rem + .3vw,1.25rem);line-height:1.7}
+#main-content .amhl-project-introduction p:last-child{margin-bottom:0}
+#main-content #amhl-project-about{margin-bottom:12px}
+@media(max-width:640px){#main-content .amhl-project-introduction{width:calc(100% - 30px);padding:20px;margin-bottom:24px}#main-content .amhl-project-introduction p{line-height:1.8}}
+
+.amhl-hero [hidden]{display:none!important}.amhl-slide-caption{position:absolute;bottom:62px;left:68px;right:68px;padding:10px 16px;border-radius:4px;background:#092234ce;color:#fff;font-size:1rem;line-height:1.5;text-align:center}.amhl-slider-empty{padding:30px;color:#fff;line-height:1.7}.amhl-hero:has(.amhl-slider-empty){min-height:160px;height:auto}.amhl-hero:has(.amhl-slider-empty) .amhl-slides{position:relative}@media(max-width:640px){.amhl-slide-caption{left:48px;right:48px;bottom:58px;padding:8px;font-size:.875rem}}

@@ -1,0 +1,1377 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "name": "Amadablam Mini Hydro Limited",
+    "tagline": "Clean Energy for Sustainable Development",
+    "email": "info@amadablamhydro.com.np",
+    "secondaryEmail": "amadablamhydro@gmail.com",
+    "phone": "+977-9852842344",
+    "secondaryPhone": "+977-9801842344",
+    "address": "Dhumbarahi Pipal Bot Chowk (Baraha Marg), Kathmandu-4, Nepal",
+    "hours": "10 AM – 5 PM, Sunday – Friday",
+    "canonicalOrigin": "https://amadablamhydro.com.np",
+    "brandImages": [
+      {
+        "src": "/media/2025/03/cropped-9032de18-0f2a-4b74-b0be-032e9a2d4464-removebg-preview-1.png",
+        "alt": "Amadablam Mini Hydro Limited"
+      },
+      {
+        "src": "/media/2025/08/nepal.icon-removebg-preview.png",
+        "alt": "Government of Nepal"
+      },
+      {
+        "src": "/media/2025/07/Screenshot_2025-07-22_122134-removebg-preview.png",
+        "alt": "Khumbu Pasang Lhamu Rural Municipality"
+      },
+      {
+        "src": "/media/2025/07/Screenshot_2025-07-22_122206-removebg-preview.png",
+        "alt": "Project partner"
+      },
+      {
+        "src": "/assets/branding/uk-international-development.png",
+        "alt": "UK International Development"
+      }
+    ],
+    "footerLinks": [
+      {
+        "label": "Alternative Energy Promotion Centre",
+        "href": "https://www.aepc.gov.np/"
+      },
+      {
+        "href": "https://moewri.gov.np/",
+        "label": "Ministry of Energy, Water Resources and Irrigation"
+      },
+      {
+        "href": "https://doed.gov.np/",
+        "label": "Department of Electricity Development"
+      },
+      {
+        "href": "https://janatakojalavidhyut.gov.np/",
+        "label": "Janatako Jalavidhyut Karyakram"
+      },
+      {
+        "href": "https://www.nea.org.np/",
+        "label": "Nepal Electricity Authority"
+      },
+      {
+        "href": "https://www.vucl.org/",
+        "label": "Vidhyut Utpadan Company Limited"
+      },
+      {
+        "href": "https://www.hidcl.org.np/",
+        "label": "Hydroelectricity Investment and Development Company Limited"
+      },
+      {
+        "href": "https://www.neaec.com.np/",
+        "label": "NEA Engineering Company Limited"
+      }
+    ],
+    "socialLinks": [
+      {
+        "href": "https://www.facebook.com/profile.php?id=61576214655327",
+        "label": "Facebook-f"
+      },
+      {
+        "href": "https://www.instagram.com/amadablamhydro/",
+        "label": "Instagram"
+      },
+      {
+        "href": "https://www.linkedin.com/company/amadablam-mini-hydro-limited/",
+        "label": "Linkedin"
+      }
+    ],
+    "menu": [
+      {
+        "label": "Home",
+        "href": "/home/",
+        "children": []
+      },
+      {
+        "label": "About Us",
+        "href": "/about-us/",
+        "children": [
+          {
+            "label": "Mission and Vision",
+            "href": "/mission-and-vision/"
+          },
+          {
+            "label": "At a Glance​",
+            "href": "/at-a-glance/"
+          },
+          {
+            "label": "Management Team",
+            "href": "/team-management/"
+          },
+          {
+            "label": "Board Director",
+            "href": "/board-director/"
+          }
+        ]
+      },
+      {
+        "label": "Projects",
+        "href": "/projects/",
+        "children": []
+      },
+      {
+        "label": "Notices",
+        "href": "/notices/",
+        "children": [
+          {
+            "label": "Company Notices",
+            "href": "/notices/"
+          },
+          {
+            "label": "News",
+            "href": "/news/"
+          },
+          {
+            "label": "Media Highlights",
+            "href": "/media-highlights/"
+          },
+          {
+            "label": "Vacancies",
+            "href": "/vacancies/"
+          },
+          {
+            "label": "IPO",
+            "href": "/ipo/"
+          }
+        ]
+      },
+      {
+        "label": "Project Progress",
+        "href": "/monthly-report/",
+        "children": [
+          {
+            "label": "Monthly Report",
+            "href": "/monthly-report/"
+          },
+          {
+            "label": "Quarterly  Report",
+            "href": "/quarterly-report/"
+          },
+          {
+            "label": "Annual Report",
+            "href": "/annual-report/"
+          }
+        ]
+      },
+      {
+        "label": "Law & Policy",
+        "href": "/law-policy/",
+        "children": [
+          {
+            "label": "Right to Information",
+            "href": "/rti/"
+          },
+          {
+            "label": "Government Policies",
+            "href": "/goverment-policies/"
+          },
+          {
+            "label": "Legal Framework",
+            "href": "/legal-framework/"
+          }
+        ]
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery/",
+        "children": []
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/",
+        "children": []
+      }
+    ],
+    "websiteCredit": {
+      "name": "Khumbu Nuru I. T. Services",
+      "href": "https://www.khamsangtrek.in/",
+      "logo": "/assets/branding/khumbu-nuru-it-logo.png"
+    }
+  },
+  "records": [
+    {
+      "id": "4a250b2f2db7c3c6",
+      "type": "media-highlight",
+      "title": "The Himalayan -> World’s Highest-Altitude Hydro Project Gets EIA Approval",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/09/The-Himalayan.pdf",
+      "format": "pdf",
+      "legacyPage": "/media-highlights/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "cdf7695351e7748c",
+      "type": "media-highlight",
+      "title": "Urja Khabar -> Feature on Amadablam Mini Hydro",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/07/Urja-Khabar-1.pdf",
+      "format": "pdf",
+      "legacyPage": "/media-highlights/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "1d39495962c6c1e4",
+      "type": "media-highlight",
+      "title": "Highest Mini-Hydropower Project Planned Near Mt Everest",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/07/Screenshot-2025-07-18-084806.png",
+      "format": "png",
+      "legacyPage": "/media-highlights/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "0537b218a4a44cc8",
+      "type": "media-highlight",
+      "title": "Siddhartha Bank to Manage Financing for Amadablam Mini Hydro Project",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/07/Screenshot-2025-07-18-105322.png",
+      "format": "png",
+      "legacyPage": "/media-highlights/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "174513852e4a79e4",
+      "type": "media-highlight",
+      "title": "World’s Highest-Altitude Hydro Project Gets EIA Approval",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/07/Bishwa-News.pdf",
+      "format": "pdf",
+      "legacyPage": "/media-highlights/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "5051eed85ad42c6c",
+      "type": "media-highlight",
+      "title": "Amadablam Mini Hydro Concludes Third AGM, Reinforcing Clean Energy Commitment in the Everest Region",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2026/01/Amadablam-Mini-Hydro-Concludes-Third-AGM-Reinforcing-Clean-Energy-Commitment-in-the-Everest-Region-Ganesh-Khatiwada-__-Ecosphere-News-Environmental-Developmental-Issues.pdf",
+      "format": "pdf",
+      "legacyPage": "/media-highlights/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "a73be4d3c0eb8896",
+      "type": "annual-report",
+      "title": "Environmental Impact Assessment (EIA) of Amadablam Mini Hydro Subproject (911 kW)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/12/FINAL-EIA-REPORT-APPROVED.pdf",
+      "format": "pdf",
+      "legacyPage": "/annual-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "0a6b54c6aca408a7",
+      "type": "annual-report",
+      "title": "Terms of Reference (ToR) for Environmental and Social Impact Assessment (ESIA) Study of Amadablam Mini Hydro Subproject (911 kW)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/07/Terms-of-Reference-ToR-ESIA.pdf",
+      "format": "pdf",
+      "legacyPage": "/annual-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "424135ae26525f3a",
+      "type": "annual-report",
+      "title": "Private Sector-led Clean Energy Development: ESIA Study of Amadablam Mini Hydro Subproject (911 kW)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/07/Private-Sector-led-Mini-grid-Energy-Access.pdf",
+      "format": "pdf",
+      "legacyPage": "/annual-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "0361eeda9bfb5213",
+      "type": "annual-report",
+      "title": "Annual Report Fiscal Year 2024/ 2025",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2024",
+      "reportMonth": null,
+      "originalRelativePath": "media/2026/01/Annual-Report.pdf",
+      "format": "pdf",
+      "legacyPage": "/annual-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "ecb484c666a58f77",
+      "type": "quarterly-report",
+      "title": "Progress Report (April–June 2025)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 4,
+      "originalRelativePath": "media/2025/07/2.-Quarterly-Progress-Report-April-June-2025.pdf",
+      "format": "pdf",
+      "legacyPage": "/quarterly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "e02a3f03ca6158b3",
+      "type": "quarterly-report",
+      "title": "Progress Report (July – September 2025)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 7,
+      "originalRelativePath": "media/2025/10/July-October-2025.pdf",
+      "format": "pdf",
+      "legacyPage": "/quarterly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "6e8ebbefb37b3027",
+      "type": "quarterly-report",
+      "title": "Progress Report (October – December 2025)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 10,
+      "originalRelativePath": "media/2026/01/Quarterly-Progress-Report-Oct.-Dec.-2025.pdf",
+      "format": "pdf",
+      "legacyPage": "/quarterly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "e1ff8ee85f5c9e87",
+      "type": "quarterly-report",
+      "title": "Progress Report (January – March 2026)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 1,
+      "originalRelativePath": "media/2026/04/5.-Quarterly-Progress-Report-Jan-March.-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/quarterly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "7f60eb9005999047",
+      "type": "quarterly-report",
+      "title": "Progress Report (April – June 2026)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 4,
+      "originalRelativePath": "media/2026/08/6.-Quarterly-Progress-Report_April-June-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/quarterly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "37774cc523c526ea",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - August 2025",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 8,
+      "originalRelativePath": "media/2025/09/Monthly-Progress-Report-August-2025.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "f796a2ff144835fe",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - July 2025",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 7,
+      "originalRelativePath": "media/2025/08/July-Monthly-Report.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "b7ca2b83a90e7404",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update – June 2025",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 6,
+      "originalRelativePath": "media/2025/07/Monthly-report.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "7c16aa7504e0946e",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - September 2025",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 9,
+      "originalRelativePath": "media/2025/09/6.-Monthly-Progress-Report-September-2025.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "879108464795136f",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - October 2025",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 10,
+      "originalRelativePath": "media/2025/11/October-Progress-Report.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "f6b56c5d4133b5a0",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - November 2025",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 11,
+      "originalRelativePath": "media/2025/12/8.-Monthly-Progress-Report-November-2025.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "3682d16b548f559a",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - December 2025",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2025",
+      "reportMonth": 12,
+      "originalRelativePath": "media/2026/01/9.-Monthly-Progress-Report-December-2025.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "ce4ddf36eb3163d4",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - January 2026",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 1,
+      "originalRelativePath": "media/2026/02/10.-Monthly-Progress-Report-January-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "a09ed3b90bfa0aeb",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - February 2026",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 2,
+      "originalRelativePath": "media/2026/03/11.-Monthly-Progress-Report-February-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "002e55a5466f03cf",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - March 2026",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 3,
+      "originalRelativePath": "media/2026/04/12.-Monthly-Progress-Report-March-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "4a74480a14c95b5a",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - April 2026",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 4,
+      "originalRelativePath": "media/2026/05/Monthly-Progress-Report-April-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "d8aef0fc74167e77",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - May 2026",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 5,
+      "originalRelativePath": "media/2026/06/2.-Monthly-Progress-Report-May-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "bc8061860ce102f6",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - June 2026",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 6,
+      "originalRelativePath": "media/2026/08/3.-Monthly-Progress-Report-June-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "6a01386b65482967",
+      "type": "monthly-report",
+      "title": "Monthly Progress Update - July 2026",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 7,
+      "originalRelativePath": "media/2026/08/4.-Monthly-Progress-Report-July-2026.pdf",
+      "format": "pdf",
+      "legacyPage": "/monthly-report/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "e31add616e7033e1",
+      "type": "notice",
+      "title": "AGM first time published ( 2082/09/01)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2082",
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/12/AGM-Notice-1st.jpeg",
+      "format": "jpeg",
+      "legacyPage": "/news/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "3335b16ca9604712",
+      "type": "notice",
+      "title": "AGM second time published (2082/09/05)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2082",
+      "reportMonth": null,
+      "originalRelativePath": "media/2025/12/AGM-Notice-2nd-.jpeg",
+      "format": "jpeg",
+      "legacyPage": "/news/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "cd690965a681794d",
+      "type": "notice",
+      "title": "Transformer (10th April 2026)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 4,
+      "originalRelativePath": "media/2026/04/notice-bidding.jpeg",
+      "format": "jpeg",
+      "legacyPage": "/news/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "94dfaf14271fef58",
+      "type": "notice",
+      "title": "EOT Crane (16th April 2026)",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": "2026",
+      "reportMonth": 4,
+      "originalRelativePath": "media/2026/04/EOT-Crane.jpeg",
+      "format": "jpeg",
+      "legacyPage": "/news/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "3821fc09895d89a7",
+      "type": "notice",
+      "title": "Share Call Notice",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2026/05/35Days.jpeg",
+      "format": "jpeg",
+      "legacyPage": "/news/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "bafac9f98e69b736",
+      "type": "notice",
+      "title": "Share Call Notice",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2026/05/3Months.jpeg",
+      "format": "jpeg",
+      "legacyPage": "/news/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    },
+    {
+      "id": "5e34b0bd0dd95a28",
+      "type": "vacancy",
+      "title": "Vacancy Announcement for Civil Engineer and Hydromechanical Engineer",
+      "description": "",
+      "status": "published",
+      "pinned": false,
+      "publicationDate": null,
+      "displayDate": null,
+      "calendar": null,
+      "reportYear": null,
+      "reportMonth": null,
+      "originalRelativePath": "media/2026/03/Vacancy_Notice_Amadablam-Mini-Hydro-Limited.pdf",
+      "format": "pdf",
+      "legacyPage": "/vacancies/",
+      "provenance": "Previously published link in reviewed reference; publication date not inferred from upload folder."
+    }
+  ],
+  "albums": [
+    {
+      "id": "08e13fa9c2958298",
+      "title": "Civil Construction Work",
+      "status": "published",
+      "description": "",
+      "photos": [
+        {
+          "order": 1,
+          "originalRelativePath": "media/2025/09/river.jpeg",
+          "caption": "",
+          "alt": "Civil Construction Work"
+        },
+        {
+          "order": 2,
+          "originalRelativePath": "media/2025/09/view_mountain.jpeg",
+          "caption": "",
+          "alt": "Civil Construction Work"
+        },
+        {
+          "order": 3,
+          "originalRelativePath": "media/2025/09/4.jpeg",
+          "caption": "",
+          "alt": "Civil Construction Work"
+        },
+        {
+          "order": 4,
+          "originalRelativePath": "media/2025/09/5.jpeg",
+          "caption": "",
+          "alt": "Civil Construction Work"
+        },
+        {
+          "order": 5,
+          "originalRelativePath": "media/2025/09/1.jpeg",
+          "caption": "",
+          "alt": "Civil Construction Work"
+        },
+        {
+          "order": 6,
+          "originalRelativePath": "media/2025/09/14.jpeg",
+          "caption": "",
+          "alt": "Civil Construction Work"
+        }
+      ],
+      "provenance": "Original reviewed gallery album"
+    },
+    {
+      "id": "207f049816b9e16c",
+      "title": "Project Inception & Agreements",
+      "status": "published",
+      "description": "",
+      "photos": [
+        {
+          "order": 1,
+          "originalRelativePath": "media/2025/09/group.jpeg",
+          "caption": "",
+          "alt": "Project Inception & Agreements"
+        },
+        {
+          "order": 2,
+          "originalRelativePath": "media/2025/09/laughfing.jpeg",
+          "caption": "",
+          "alt": "Project Inception & Agreements"
+        },
+        {
+          "order": 3,
+          "originalRelativePath": "media/2025/09/all.jpeg",
+          "caption": "",
+          "alt": "Project Inception & Agreements"
+        },
+        {
+          "order": 4,
+          "originalRelativePath": "media/2025/09/achu.jpeg",
+          "caption": "",
+          "alt": "Project Inception & Agreements"
+        }
+      ],
+      "provenance": "Original reviewed gallery album"
+    },
+    {
+      "id": "14cd1e8962dc1dfc",
+      "title": "Penstock Pipe Transportation",
+      "status": "published",
+      "description": "",
+      "photos": [
+        {
+          "order": 1,
+          "originalRelativePath": "media/2025/12/Image.jpg",
+          "caption": "",
+          "alt": "Penstock Pipe Transportation"
+        },
+        {
+          "order": 2,
+          "originalRelativePath": "media/2025/12/Image-1.jpg",
+          "caption": "",
+          "alt": "Penstock Pipe Transportation"
+        },
+        {
+          "order": 3,
+          "originalRelativePath": "media/2025/12/Image-2-scaled.jpg",
+          "caption": "",
+          "alt": "Penstock Pipe Transportation"
+        },
+        {
+          "order": 4,
+          "originalRelativePath": "media/2025/12/penstock-pipe-in-surke.jpeg",
+          "caption": "",
+          "alt": "Penstock Pipe Transportation"
+        }
+      ],
+      "provenance": "Original reviewed gallery album"
+    }
+  ],
+  "pages": [
+    {
+      "legacyId": 3688,
+      "route": "/at-a-glance/",
+      "title": "At a Glance​",
+      "templateSource": "3688.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-4b01f77 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<h2><span style=\"color: #000000\">Amadablam Mini Hydro Project&nbsp;</span></h2><ul><li><p><span style=\"color: #000000\">📍 <strong>Location:</strong> Khumbu Pasanglhamu Rural Municipality-4, Solukhumbu, Nepal</span></p></li><li><p><span style=\"color: #000000\">🏔️ <strong>Altitude:</strong> Built at around <strong>4,424 m</strong>, among the <strong>highest hydropower projects in the world</strong></span></p></li><li><p><span style=\"color: #000000\">🌊 <strong>River Source:</strong> Cholunche Khola, fed by the Nare Glacier</span></p></li><li><p><span style=\"color: #000000\">⚡ <strong>Installed Capacity:</strong> <strong>911 kW</strong></span></p></li><li><p><span style=\"color: #000000\">🔄 <strong>Turbines:</strong> 2 × 485 kW (Total: 970 kW)</span></p></li><li><p><span style=\"color: #000000\">💡 <strong>Annual Generation:</strong> <strong>6.38 GWh</strong></span></p></li><li><p><span style=\"color: #000000\">⛰️ <strong>Gross Head:</strong> <strong>471.87 m</strong></span></p></li><li><p><span style=\"color: #000000\">💧 <strong>Water Flow:</strong> 0.25 m³/s at Q80%</span></p></li><li><p><span style=\"color: #000000\">🏘️ <strong>Impact:</strong> Delivering clean electricity to <strong>20+ remote Himalayan villages</strong></span></p></li><li><p><span style=\"color: #000000\">🤝 <strong>Support:</strong> Government of Nepal (GoN) &amp; World Bank (WB)</span></p></li><li><p><span style=\"color: #000000\">🌱 <strong>Contribution:</strong> Driving clean energy, sustainable development, and climate resilience in the Everest region.</span></p></li></ul>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Amadablam Mini Hydro Project 📍 Location: Khumbu Pasanglhamu Rural Municipality-4, Solukhumbu, Nepal 🏔️ Altitude: Built at around 4,424 m , among the highest hydropower projects in the world 🌊 River Source: Cholunche Khola, fed by the Nare Glacier ⚡ Installed Capacity: 911 kW 🔄 Turbines: 2 × 485 kW (Total: 970 kW) 💡 Annual Generation: 6.38 GWh ⛰️ Gross Head: 471.87 m 💧 Water Flow: 0.25 m³/s at Q80% 🏘️ Impact: Delivering clean electricity to 20+ remote Himalayan villages 🤝 Support: Government of Nepal (GoN) & World Bank (WB) 🌱 Contribution: Driving clean energy, sustainable development, and climate resilience in the Everest region."
+        }
+      ]
+    },
+    {
+      "legacyId": 3662,
+      "route": "/mission-and-vision/",
+      "title": "Mission and Vision",
+      "templateSource": "3662.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"eael_hover_effect elementor-element elementor-element-d44ea19 elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<h6 style=\"padding-left: 40px\"><img decoding=\"async\" alt=\"Amadablam Hydro photograph\" class=\"wp-image-2951 aligncenter\" height=\"156\" src=\"/media/2025/08/Blue___Green_Simple_Organic_Eco_Energy_Logo__2_-removebg-preview-300x300.png\" width=\"156\" srcset=\"/media/2025/08/Blue___Green_Simple_Organic_Eco_Energy_Logo__2_-removebg-preview-300x300.png 300w, /media/2025/08/Blue___Green_Simple_Organic_Eco_Energy_Logo__2_-removebg-preview-150x150.png 150w, /media/2025/08/Blue___Green_Simple_Organic_Eco_Energy_Logo__2_-removebg-preview.png 500w\" sizes=\"(max-width: 156px) 100vw, 156px\" loading=\"lazy\"></h6><h6 style=\"padding-left: 40px\"><strong style=\"font-size: 17.6px\"><span style=\"color: #000000;text-decoration: underline\">Mission</span></strong></h6><h6 style=\"padding-left: 40px\"><span style=\"color: #000000\">The mission of the Amadablam Mini Hydro project is to provide reliable and sustainable electricity to remote off-grid communities in the Khumbu Pasang Lhamu Rural Municipality. By harnessing clean hydropower energy, the project aims to improve the quality of life for local residents, promote economic development, and enhance tourism sustainability while ensuring environmental and social responsibility.</span></h6><h6><span style=\"text-decoration: underline\"><strong><span style=\"color: #000000;text-decoration: underline\">&nbsp;</span></strong></span></h6><h6><span style=\"color: #000000\"><u>_</u></span></h6><h6><span style=\"text-decoration: underline\"><strong><span style=\"color: #000000;text-decoration: underline\">&nbsp;</span></strong></span></h6><h6><strong style=\"font-style: inherit;background-color: transparent;color: var( --e-global-color-primary )\"><span style=\"color: #000000\">Vision</span></strong></h6><h6 style=\"text-align: center\"><span style=\"color: #000000\">The vision of the Amadablam Mini Hydro project is to be a model for sustainable and eco-friendly energy development in Nepal, empowering indigenous communities and supporting local economic growth. The project envisions fostering self-sufficiency in energy, preserving the ecological integrity of Sagarmatha National Park, and contributing to a greener and more resilient future.</span></h6>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Mission The mission of the Amadablam Mini Hydro project is to provide reliable and sustainable electricity to remote off-grid communities in the Khumbu Pasang Lhamu Rural Municipality. By harnessing clean hydropower energy, the project aims to improve the quality of life for local residents, promote economic development, and enhance tourism sustainability while ensuring environmental and social responsibility. _ Vision The vision of the Amadablam Mini Hydro project is to be a model for sustainable and eco-friendly energy development in Nepal, empowering indigenous communities and supporting local economic growth. The project envisions fostering self-sufficiency in energy, preserving the ecological integrity of Sagarmatha National Park, and contributing to a greener and more resilient future."
+        },
+        {
+          "key": "text-2",
+          "label": "Content section 2",
+          "originalHTML": "<div class=\"elementor-element elementor-element-c43c56b elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><span style=\"text-decoration: underline;color: #000000\"><strong>&nbsp;Objectives</strong></span></p><p><span style=\"color: #000000\">&nbsp;Assess Environmental &amp; Social Impact – Conduct a detailed study of the existing environmental and social conditions to guide responsible project implementation.</span></p><p><span style=\"color: #000000\">&nbsp;Define Influence Area – Identify communities and ecosystems affected by the project to ensure effective impact management.</span></p><p><span style=\"color: #000000\">&nbsp;Impact Analysis &amp; Mitigation – Evaluate both positive and negative effects on the environment, economy, and society, and implement strategies to minimize risks while maximizing benefits.</span></p><p><span style=\"color: #000000\">&nbsp;Alternative Analysis – Explore and compare different energy solutions, including solar, grid extension, and site alternatives, to select the most sustainable approach.</span></p><p><span style=\"color: #000000\">&nbsp;Regulatory Compliance &amp; Financing Eligibility – Ensure alignment with Nepal’s legal framework, financial regulations, and international environmental standards, including World Bank policies.</span></p><p><span style=\"color: #000000\">&nbsp;Environmental &amp; Social Management Plan (ESMP) – Develop a comprehensive plan with monitoring, reporting, and auditing mechanisms to ensure long-term sustainability.</span></p><p><span style=\"color: #000000\">&nbsp;Institutional &amp; Safety Framework – Establish necessary structures for effective project execution, including Occupational Health &amp; Safety, Emergency Preparedness, Labour Management, Gender Development, and Transport Management Plans.</span></p><p><span style=\"color: #000000\">&nbsp;Stakeholder Engagement &amp; Benefit Sharing – Actively involve local communities, ensure transparent communication, and implement a fair benefit-sharing mechanism.</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Objectives Assess Environmental & Social Impact – Conduct a detailed study of the existing environmental and social conditions to guide responsible project implementation. Define Influence Area – Identify communities and ecosystems affected by the project to ensure effective impact management. Impact Analysis & Mitigation – Evaluate both positive and negative effects on the environment, economy, and society, and implement strategies to minimize risks while maximizing benefits. Alternative Analysis – Explore and compare different energy solutions, including solar, grid extension, and site alternatives, to select the most sustainable approach. Regulatory Compliance & Financing Eligibility – Ensure alignment with Nepal’s legal framework, financial regulations, and international environmental standards, including World Bank policies. Environmental & Social Management Plan (ESMP) – Develop a comprehensive plan with monitoring, reporting, and auditing mechanisms to ensure long-term sustainability. Institutional & Safety Framework – Establish necessary structures for effective project execution, including Occupational Health & Safety, Emergency Preparedness, Labour Management, Gender Development, and Transport Management Plans. Stakeholder Engagement & Benefit Sharing – Actively involve local communities, ensure transparent communication, and implement a fair benefit-sharing mechanism."
+        }
+      ]
+    },
+    {
+      "legacyId": 3355,
+      "route": "/home/",
+      "title": "Home",
+      "templateSource": "3355.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-f813f42 elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<blockquote><p>The Amadablam Mini Hydro Project (911 kW), built at an altitude of over 4,400 meters in the Everest region, is recognized as the highest-altitude mini hydropower plant in the world. Developed by Amadablam Mini Hydro Ltd., the run-of-river system harnesses the waters of Cholunche Khola (Nare Khola) to supply clean and reliable electricity to 451 households across 19 remote Sherpa villages, including Chukhung, Dingboche, Pangboche, Tengboche, and others. Implemented under the MGEAP program with support from the Government of Nepal, the World Bank, and the Ministry of Forest and Environment, the project follows strict environmental safeguards within Sagarmatha National Park, a UNESCO World Heritage Site. By delivering sustainable energy to homes, lodges, and local businesses, the project is transforming daily life in the Khumbu region enhancing tourism, supporting livelihoods, empowering indigenous communities, and contributing to a greener, more resilient future in one of the world’s most iconic mountain landscapes.</p></blockquote>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "The Amadablam Mini Hydro Project (911 kW), built at an altitude of over 4,400 meters in the Everest region, is recognized as the highest-altitude mini hydropower plant in the world. Developed by Amadablam Mini Hydro Ltd., the run-of-river system harnesses the waters of Cholunche Khola (Nare Khola) to supply clean and reliable electricity to 451 households across 19 remote Sherpa villages, including Chukhung, Dingboche, Pangboche, Tengboche, and others. Implemented under the MGEAP program with support from the Government of Nepal, the World Bank, and the Ministry of Forest and Environment, the project follows strict environmental safeguards within Sagarmatha National Park, a UNESCO World Heritage Site. By delivering sustainable energy to homes, lodges, and local businesses, the project is transforming daily life in the Khumbu region enhancing tourism, supporting livelihoods, empowering indigenous communities, and contributing to a greener, more resilient future in one of the world’s most iconic mountain landscapes."
+        }
+      ]
+    },
+    {
+      "legacyId": 3161,
+      "route": "/gallery/",
+      "title": "Gallery",
+      "templateSource": "3161.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": []
+    },
+    {
+      "legacyId": 1912,
+      "route": "/media-highlights/",
+      "title": "Media Highlights",
+      "templateSource": "1912.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-cea7e37 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><a href=\"/media/2025/09/The-Himalayan.pdf\"><strong>The Himalayan -&gt; World’s Highest-Altitude Hydro Project Gets EIA Approval</strong></a><br><span style=\"color: #000000\">Description: An external coverage article from <em>The Himalayan</em> (September 30, 2024), highlighting the <a href=\"/projects/\">Amadablam Mini Hydro Project</a> — a 911 kW run-of-river plant at over 4,400 meters in Pangboche, Solukhumbu, set to power 451 households across 19 Everest-region settlements as the world’s highest-altitude mini-hydropower project.</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "The Himalayan -> World’s Highest-Altitude Hydro Project Gets EIA Approval Description: An external coverage article from The Himalayan (September 30, 2024), highlighting the Amadablam Mini Hydro Project — a 911 kW run-of-river plant at over 4,400 meters in Pangboche, Solukhumbu, set to power 451 households across 19 Everest-region settlements as the world’s highest-altitude mini-hydropower project."
+        },
+        {
+          "key": "text-2",
+          "label": "Content section 2",
+          "originalHTML": "<div class=\"elementor-element elementor-element-77d6405 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><a href=\"/media/2025/07/Urja-Khabar-1.pdf\"><b>Urja Khabar -&gt; Feature on Amadablam Mini Hydro</b><b></b></a><a href=\"/media/2025/07/Urja-Khabar-1.pdf\"><b><br></b></a><span style=\"color: #000000\">Description : An external coverage article from Urja Khabar, highlighting developments and updates about the <a href=\"/projects/\">Amadablam Mini Hydro Project</a>.</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Urja Khabar -> Feature on Amadablam Mini Hydro Description : An external coverage article from Urja Khabar, highlighting developments and updates about the Amadablam Mini Hydro Project ."
+        },
+        {
+          "key": "text-3",
+          "label": "Content section 3",
+          "originalHTML": "<div class=\"elementor-element elementor-element-b915c6b elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><span style=\"color: #000000\"><b><a href=\"/media/2025/07/Screenshot-2025-07-18-084806.png\">Highest Mini-Hydropower Project Planned Near Mt Everest</a><br></b>Description: An external media article published by United News of India (UNI) highlights the <a href=\"/projects/\">Amadablam Mini Hydro Project</a>, the world’s highest-altitude mini hydropower plant, located at 4,400 meters in the Everest region. The article covers the project’s EIA approval by the Nepal government and its significance in powering remote mountain communities through clean energy.</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Highest Mini-Hydropower Project Planned Near Mt Everest Description: An external media article published by United News of India (UNI) highlights the Amadablam Mini Hydro Project , the world’s highest-altitude mini hydropower plant, located at 4,400 meters in the Everest region. The article covers the project’s EIA approval by the Nepal government and its significance in powering remote mountain communities through clean energy."
+        },
+        {
+          "key": "text-4",
+          "label": "Content section 4",
+          "originalHTML": "<div class=\"elementor-element elementor-element-6aca8ec elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><span style=\"color: #000000\"><a href=\"/media/2025/07/Screenshot-2025-07-18-105322.png\"><strong>Siddhartha Bank to Manage Financing for Amadablam Mini Hydro Project</strong></a><br>Description:&nbsp;Siddhartha Bank Limited has signed an agreement to manage the credit facility for the 911 kW Amadablam Mini Hydro Project, set to be constructed at Pangboche in Solukhumbu district. Situated at an altitude of 4,423 meters, the project marks a major step toward sustainable energy development in the Everest region</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Siddhartha Bank to Manage Financing for Amadablam Mini Hydro Project Description: Siddhartha Bank Limited has signed an agreement to manage the credit facility for the 911 kW Amadablam Mini Hydro Project, set to be constructed at Pangboche in Solukhumbu district. Situated at an altitude of 4,423 meters, the project marks a major step toward sustainable energy development in the Everest region"
+        },
+        {
+          "key": "text-5",
+          "label": "Content section 5",
+          "originalHTML": "<div class=\"elementor-element elementor-element-830c5ee elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><span style=\"color: #000000\"><b><a href=\"/media/2025/07/Bishwa-News.pdf\">World’s Highest-Altitude Hydro Project Gets EIA Approval</a><br></b>Description:Published on Vishwasandesh (October 1, 2024), the article highlights the Amadablam Mini Hydro Project, 911 kW run-of-river hydropower project located at an altitude of over 4,400 meters in Pangboche, Solukhumbu.</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "World’s Highest-Altitude Hydro Project Gets EIA Approval Description:Published on Vishwasandesh (October 1, 2024), the article highlights the Amadablam Mini Hydro Project, 911 kW run-of-river hydropower project located at an altitude of over 4,400 meters in Pangboche, Solukhumbu."
+        },
+        {
+          "key": "text-6",
+          "label": "Content section 6",
+          "originalHTML": "<div class=\"elementor-element elementor-element-3b2ecfc elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><a href=\"/media/2026/01/Amadablam-Mini-Hydro-Concludes-Third-AGM-Reinforcing-Clean-Energy-Commitment-in-the-Everest-Region-Ganesh-Khatiwada-__-Ecosphere-News-Environmental-Developmental-Issues.pdf\"><strong>Amadablam Mini Hydro Concludes Third AGM, Reinforcing Clean Energy Commitment in the Everest Region</strong></a><br>Description: Published on Ecosphereephere News (January 7, 2026), the article reports on the successful conclusion of the Third Annual General Meeting (AGM) of Amadablam Mini Hydro Limited, highlighting its 911 kW high-altitude hydropower project in Pangboche, Solukhumbu, and its role in delivering clean energy and socio-economic benefits to remote Himalayan communities.</p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Amadablam Mini Hydro Concludes Third AGM, Reinforcing Clean Energy Commitment in the Everest Region Description: Published on Ecosphereephere News (January 7, 2026), the article reports on the successful conclusion of the Third Annual General Meeting (AGM) of Amadablam Mini Hydro Limited, highlighting its 911 kW high-altitude hydropower project in Pangboche, Solukhumbu, and its role in delivering clean energy and socio-economic benefits to remote Himalayan communities."
+        }
+      ]
+    },
+    {
+      "legacyId": 1909,
+      "route": "/annual-report/",
+      "title": "Annual Report",
+      "templateSource": "1909.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": []
+    },
+    {
+      "legacyId": 1906,
+      "route": "/quarterly-report/",
+      "title": "Quarterly  Report",
+      "templateSource": "1906.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": []
+    },
+    {
+      "legacyId": 1903,
+      "route": "/monthly-report/",
+      "title": "Monthly Report",
+      "templateSource": "1903.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": []
+    },
+    {
+      "legacyId": 1861,
+      "route": "/news/",
+      "title": "News",
+      "templateSource": "1861.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": []
+    },
+    {
+      "legacyId": 1503,
+      "route": "/vacancies/",
+      "title": "Vacancies",
+      "templateSource": "1503.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-8fd9d36 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><span style=\"color: #000000\"><strong>Notice: Vacancy Announcement for Civil Engineer&nbsp; and Hydromechanical Engineer</strong>👉 <em>Please refer to the full Terms of Reference in the attached <span style=\"color: #0000ff\"><a href=\"/media/2026/03/Vacancy_Notice_Amadablam-Mini-Hydro-Limited.pdf\" style=\"color: #0000ff\">PDF</a>.</span></em></span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Notice: Vacancy Announcement for Civil Engineer and Hydromechanical Engineer 👉 Please refer to the full Terms of Reference in the attached PDF ."
+        }
+      ]
+    },
+    {
+      "legacyId": 1281,
+      "route": "/",
+      "title": "Amadablam Mini Hydro Limited",
+      "templateSource": "1281.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-6a3ecee2 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><span style=\"color: #333399\"><strong>Amadablam Mini&nbsp; Hydro</strong></span> — Delivering Excellence in Sustainable Hydropower Services in Nepal’s Himalayan Region</p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Amadablam Mini Hydro — Delivering Excellence in Sustainable Hydropower Services in Nepal’s Himalayan Region"
+        }
+      ]
+    },
+    {
+      "legacyId": 970,
+      "route": "/rti/",
+      "title": "Right to Information",
+      "templateSource": "970.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-51789bb elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p>Coming soon</p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Coming soon"
+        }
+      ]
+    },
+    {
+      "legacyId": 968,
+      "route": "/legal-framework/",
+      "title": "Legal Framework",
+      "templateSource": "968.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": []
+    },
+    {
+      "legacyId": 966,
+      "route": "/goverment-policies/",
+      "title": "Government Policies",
+      "templateSource": "966.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-8f7ad76 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><b>🇳🇵 National Laws &amp; Policies</b></p><p>🔹 Constitution of Nepal – Guarantees environmental protection and sustainable infrastructure.<br>🔹 Hydropower Development Policy, 2001 – Guides hydropower generation and energy distribution.<br>🔹 Environment Protection Act, 2019 – Mandates Environmental Impact Assessments (EIA).<br>🔹 National Water Resource Strategy, 2002 – Ensures sustainable water resource management.<br>🔹 Land Acquisition &amp; Resettlement Policy, 2015 – Provides fair compensation to affected communities.<br>🔹 National Occupational Safety &amp; Health Policy, 2019 – Ensures safety in project construction and operations.<br>🔹 Renewable Energy Subsidy Policy, 2016 – Supports renewable energy adoption and financing.<br>🔹 Forest Act, 2019 – Regulates land use and environmental protection in forested areas.</p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "🇳🇵 National Laws & Policies 🔹 Constitution of Nepal – Guarantees environmental protection and sustainable infrastructure. 🔹 Hydropower Development Policy, 2001 – Guides hydropower generation and energy distribution. 🔹 Environment Protection Act, 2019 – Mandates Environmental Impact Assessments (EIA). 🔹 National Water Resource Strategy, 2002 – Ensures sustainable water resource management. 🔹 Land Acquisition & Resettlement Policy, 2015 – Provides fair compensation to affected communities. 🔹 National Occupational Safety & Health Policy, 2019 – Ensures safety in project construction and operations. 🔹 Renewable Energy Subsidy Policy, 2016 – Supports renewable energy adoption and financing. 🔹 Forest Act, 2019 – Regulates land use and environmental protection in forested areas."
+        },
+        {
+          "key": "text-2",
+          "label": "Content section 2",
+          "originalHTML": "<div class=\"elementor-element elementor-element-9d47864 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><b>🌍 International Standards &amp; Agreements</b></span></p><p style=\"text-align: center\"><span style=\"color: #000000\">🔹 World Bank Environmental &amp; Social Safeguard Policies – Ensures sustainable and ethical project execution.</span><br><span style=\"color: #000000\">🔹 United Nations Declaration on the Rights of Indigenous Peoples (UNDRIP), 2007 – Protects indigenous communities in project areas.</span><br><span style=\"color: #000000\">🔹 International Labour Organization (ILO) Convention, 1998 – Ensures fair labor policies.</span><br><span style=\"color: #000000\">🔹 Convention on Biological Diversity (CBD), 1992 – Promotes biodiversity conservation in project areas.</span><br><span style=\"color: #000000\">🔹 World Heritage Convention, 1975 – Protects cultural and natural heritage sites like Sagarmatha National Park.</span><br><span style=\"color: #000000\">🔹 Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), 1973 – Safeguards endangered wildlife in hydropower regions.</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "🌍 International Standards & Agreements 🔹 World Bank Environmental & Social Safeguard Policies – Ensures sustainable and ethical project execution. 🔹 United Nations Declaration on the Rights of Indigenous Peoples (UNDRIP), 2007 – Protects indigenous communities in project areas. 🔹 International Labour Organization (ILO) Convention, 1998 – Ensures fair labor policies. 🔹 Convention on Biological Diversity (CBD), 1992 – Promotes biodiversity conservation in project areas. 🔹 World Heritage Convention, 1975 – Protects cultural and natural heritage sites like Sagarmatha National Park. 🔹 Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), 1973 – Safeguards endangered wildlife in hydropower regions."
+        }
+      ]
+    },
+    {
+      "legacyId": 513,
+      "route": "/law-policy/",
+      "title": "Law & Policy",
+      "templateSource": "513.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-f031569 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"padding-left: 40px\"><span style=\"color: #000000\"><strong>Law &amp; Policy of Amadablam Mini Hydro Project (AMHP)</strong></span></p><p style=\"padding-left: 40px\"><span style=\"color: #000000\">The <strong>Amadablam Mini Hydro Project (AMHP)</strong> operates under strict compliance with <strong>national and international legal frameworks</strong> to ensure <strong>sustainability, environmental protection, and responsible hydropower development</strong>. The project follows <strong>government policies, environmental standards, and global best practices</strong> to promote <strong>clean energy, conservation, and fair resource management</strong>.</span></p><p style=\"padding-left: 40px\"><span style=\"color: #000000\"><strong>Key Laws &amp; Policies <span style=\"color: #000000\">Governing AMHP</span></strong></span></p><p style=\"padding-left: 40px\"><span style=\"color: #000000\"><strong>🇳🇵 National Laws &amp; Policies</strong></span></p><p style=\"padding-left: 40px\"><span style=\"color: #000000\">🔹 <strong>Constitution of Nepal</strong> – Guarantees environmental protection and sustainable infrastructure.</span><br><span style=\"color: #000000\">🔹 <strong>Hydropower Development Policy, 2001</strong> – Guides hydropower generation and energy distribution.</span><br><span style=\"color: #000000\">🔹 <strong>Environment Protection Act, 2019</strong> – Mandates Environmental Impact Assessments (EIA).</span><br><span style=\"color: #000000\">🔹 <strong>National Water Resource Strategy, 2002</strong> – Ensures sustainable water resource management.</span><br><span style=\"color: #000000\">🔹 <strong>Land Acquisition &amp; Resettlement Policy, 2015</strong> – Provides fair compensation to affected communities.</span><br><span style=\"color: #000000\">🔹 <strong>National Occupational Safety &amp; Health Policy, 2019</strong> – Ensures safety in project construction and operations.</span><br><span style=\"color: #000000\">🔹 <strong>Renewable Energy Subsidy Policy, 2016</strong> – Supports renewable energy adoption and financing.</span><br><span style=\"color: #000000\">🔹 <strong>Forest Act, 2019</strong> – Regulates land use and environmental protection in forested areas.</span></p><p style=\"padding-left: 40px\"><span style=\"color: #000000\"><strong>🌍 International Standards &amp; Agreements</strong></span></p><p style=\"padding-left: 40px\"><span style=\"color: #000000\">🔹 <strong>World Bank Environmental &amp; Social Safeguard Policies</strong> – Ensures sustainable and ethical project execution.</span><br><span style=\"color: #000000\">🔹 <strong>United Nations Declaration on the Rights of Indigenous Peoples (UNDRIP), 2007</strong> – Protects indigenous communities in project areas.</span><br><span style=\"color: #000000\">🔹 <strong>International Labour Organization (ILO) Convention, 1998</strong> – Ensures fair labor policies.</span><br><span style=\"color: #000000\">🔹 <strong>Convention on Biological Diversity (CBD), 1992</strong> – Promotes biodiversity conservation in project areas.</span><br><span style=\"color: #000000\">🔹 <strong>World Heritage Convention, 1975</strong> – Protects cultural and natural heritage sites like Sagarmatha National Park.</span><br><span style=\"color: #000000\">🔹 <strong>Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), 1973</strong> – Safeguards endangered wildlife in hydropower regions.</span></p><p style=\"padding-left: 40px\">&nbsp;</p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Law & Policy of Amadablam Mini Hydro Project (AMHP) The Amadablam Mini Hydro Project (AMHP) operates under strict compliance with national and international legal frameworks to ensure sustainability, environmental protection, and responsible hydropower development . The project follows government policies, environmental standards, and global best practices to promote clean energy, conservation, and fair resource management . Key Laws & Policies Governing AMHP 🇳🇵 National Laws & Policies 🔹 Constitution of Nepal – Guarantees environmental protection and sustainable infrastructure. 🔹 Hydropower Development Policy, 2001 – Guides hydropower generation and energy distribution. 🔹 Environment Protection Act, 2019 – Mandates Environmental Impact Assessments (EIA). 🔹 National Water Resource Strategy, 2002 – Ensures sustainable water resource management. 🔹 Land Acquisition & Resettlement Policy, 2015 – Provides fair compensation to affected communities. 🔹 National Occupational Safety & Health Policy, 2019 – Ensures safety in project construction and operations. 🔹 Renewable Energy Subsidy Policy, 2016 – Supports renewable energy adoption and financing. 🔹 Forest Act, 2019 – Regulates land use and environmental protection in forested areas. 🌍 International Standards & Agreements 🔹 World Bank Environmental & Social Safeguard Policies – Ensures sustainable and ethical project execution. 🔹 United Nations Declaration on the Rights of Indigenous Peoples (UNDRIP), 2007 – Protects indigenous communities in project areas. 🔹 International Labour Organization (ILO) Convention, 1998 – Ensures fair labor policies. 🔹 Convention on Biological Diversity (CBD), 1992 – Promotes biodiversity conservation in project areas. 🔹 World Heritage Convention, 1975 – Protects cultural and natural heritage sites like Sagarmatha National Park. 🔹 Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES), 1973 – Safeguards endangered wildlife in hydropower regions."
+        },
+        {
+          "key": "text-2",
+          "label": "Content section 2",
+          "originalHTML": "<div class=\"elementor-element elementor-element-230c95a elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><strong><span style=\"color: #000000\">For a detailed understanding of the project’s legal and policy framework, download the full<a href=\"/media/2025/02/AMADABLAM_MINI_HYDRO_LAW_AND_POLICY.pdf\"> PDF</a></span></strong></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "For a detailed understanding of the project’s legal and policy framework, download the full PDF"
+        }
+      ]
+    },
+    {
+      "legacyId": 480,
+      "route": "/contact/",
+      "title": "Contact",
+      "templateSource": "480.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-7f80a93 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<h4 style=\"text-align: center\"><span style=\"color: #000000\"><strong><span class=\"hljs-attr\"><span class=\"hljs-string\">Pangboche |</span></span>&nbsp;Khumbu Pasang Lhamu Rural Municipality -4 Khumjung | Solukhumbu |&nbsp;<span class=\"hljs-string\">Nepal</span></strong></span></h4><h4 style=\"text-align: center\"><span style=\"color: #000000\"><strong><span class=\"hljs-attr\">Phone:</span>&nbsp;<span class=\"hljs-string\">+977-9852842344</span></strong></span></h4><h4 style=\"text-align: center\"><span style=\"color: #000000\"><strong>&nbsp;<span class=\"hljs-attr\">Email:</span> amadablamhydro@gmail.com</strong></span></h4>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Pangboche | Khumbu Pasang Lhamu Rural Municipality -4 Khumjung | Solukhumbu | Nepal Phone: +977-9852842344 Email: amadablamhydro@gmail.com"
+        }
+      ]
+    },
+    {
+      "legacyId": 475,
+      "route": "/projects/",
+      "title": "Projects",
+      "templateSource": "475.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-9515936 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><span style=\"color: #000000\"><strong>About:</strong> Amadablam Mini Hydro Subproject (AMHP)</span></p><p><span style=\"color: #000000\">(AMHP) is a run-of-river hydropower project harnessing the power of Cholunche Khola to generate 911 kW of clean, renewable energy.&nbsp;</span></p><p><strong><span style=\"color: #000000\">Project&nbsp; Overview</span></strong></p><p><span style=\"color: #000000\">🔹 Location: Pangboche, Solukhumbu, Nepal</span><br><span style=\"color: #000000\">🔹 Installed Capacity: 911 kW</span><br><span style=\"color: #000000\">🔹 Beneficiary Households: 451</span><br><span style=\"color: #000000\">🔹 Type: Run-of-river&nbsp;hydropower</span></p><p><strong><span style=\"color: #000000\">🗺 Location &amp; Accessibility</span></strong></p><p><span style=\"color: #000000\">🔹 Geographical Coordinates: 27°50’50″N – 27°51’40″N, 86°47’49″E – 86°49’19″E</span><br><span style=\"color: #000000\">🔹 Elevation: 3,951.18m – 4,422m above sea level</span><br><span style=\"color: #000000\">🔹 Nearest Town: Namche Bazaar (13 km away)</span><br><span style=\"color: #000000\">🔹 How to Reach:</span><br><span style=\"color: #000000\">▪ ✈ By Air: Kathmandu ✈ Lukla → 1 – 2 days walk</span><br><span style=\"color: #000000\">▪ 🚗 By Road: Kathmandu -&gt; Salleri → Seasonal road to Surke → 1 – 2 days walk</span></p><p><strong><span style=\"color: #000000\">⚙ Technical Highlights</span></strong></p><p><span style=\"color: #000000\">🔹 Water Source: Cholunche Khola</span><br><span style=\"color: #000000\">🔹 Catchment Area: 28 km²</span><br><span style=\"color: #000000\">🔹 Net Head: 448.86 m</span><br><span style=\"color: #000000\">🔹 Annual Energy Production: 7,225,781.76 kWh</span><br><span style=\"color: #000000\">🔹 Powerhouse Location: 27°51’12.98″N, 86°47’49.21″E</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "About: Amadablam Mini Hydro Subproject (AMHP) (AMHP) is a run-of-river hydropower project harnessing the power of Cholunche Khola to generate 911 kW of clean, renewable energy. Project Overview 🔹 Location: Pangboche, Solukhumbu, Nepal 🔹 Installed Capacity: 911 kW 🔹 Beneficiary Households: 451 🔹 Type: Run-of-river hydropower 🗺 Location & Accessibility 🔹 Geographical Coordinates: 27°50’50″N – 27°51’40″N, 86°47’49″E – 86°49’19″E 🔹 Elevation: 3,951.18m – 4,422m above sea level 🔹 Nearest Town: Namche Bazaar (13 km away) 🔹 How to Reach: ▪ ✈ By Air: Kathmandu ✈ Lukla → 1 – 2 days walk ▪ 🚗 By Road: Kathmandu -> Salleri → Seasonal road to Surke → 1 – 2 days walk ⚙ Technical Highlights 🔹 Water Source: Cholunche Khola 🔹 Catchment Area: 28 km² 🔹 Net Head: 448.86 m 🔹 Annual Energy Production: 7,225,781.76 kWh 🔹 Powerhouse Location: 27°51’12.98″N, 86°47’49.21″E"
+        },
+        {
+          "key": "text-2",
+          "label": "Content section 2",
+          "originalHTML": "<div class=\"elementor-element elementor-element-58aaf22 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><strong><span style=\"color: #000000\">🛠 Project Infrastructure</span></strong></p>\n<p><span style=\"color: #000000\">🔹 Headworks: Intake, desanding basin, penstock pipe</span><br><span style=\"color: #000000\">🔹 Powerhouse: 2× Horizontal Shaft Pelton Turbines</span><br><span style=\"color: #000000\">🔹 Transmission &amp; Distribution: 64.45 km underground &amp; overhead lines</span><br><span style=\"color: #000000\">🔹 Switchyard: Indoor, 11 kV</span></p>\n<p><strong><span style=\"color: #000000\">🌿 Environmental &amp; Social Compliance</span></strong></p>\n<p><span style=\"color: #000000\">The Amadablam Mini Hydro Project prioritizes environmental sustainability and minimal ecological impact. To preserve the natural landscape, transmission and distribution lines are underground, except at river crossings.</span></p>\n<p><strong><span style=\"color: #000000\">📜 This project complies with:</span></strong><br><span style=\"color: #000000\">🔹 Hydropower Development Policy, 2001</span><br><span style=\"color: #000000\">🔹 Environment Protection Act, 2019</span><br><span style=\"color: #000000\">🔹 National Water Resource Strategy, 2002</span><br><span style=\"color: #000000\">🔹 World Bank Environmental &amp; Social Safeguard Policies</span></p>\n<p><strong><span style=\"color: #000000\">📊 Financial &amp; Economic Impact</span></strong></p>\n<p><span style=\"color: #000000\">🔹 Total Project Cost: NRs. 618,901,638.89</span><br><span style=\"color: #000000\">🔹 Funding Breakdown:</span></p><p><span style=\"color: #000000\">▪ 48.21% – Alternative Energy Promotion Centre (AEPC)</span><br><span style=\"color: #000000\">▪ 20.73% – Subsidy</span></p>\n<p><span style=\"color: #000000\">▪ 27.48% – Viability Gap Fund (VGF)</span></p>\n<p><br></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "🛠 Project Infrastructure 🔹 Headworks: Intake, desanding basin, penstock pipe 🔹 Powerhouse: 2× Horizontal Shaft Pelton Turbines 🔹 Transmission & Distribution: 64.45 km underground & overhead lines 🔹 Switchyard: Indoor, 11 kV 🌿 Environmental & Social Compliance The Amadablam Mini Hydro Project prioritizes environmental sustainability and minimal ecological impact. To preserve the natural landscape, transmission and distribution lines are underground, except at river crossings. 📜 This project complies with: 🔹 Hydropower Development Policy, 2001 🔹 Environment Protection Act, 2019 🔹 National Water Resource Strategy, 2002 🔹 World Bank Environmental & Social Safeguard Policies 📊 Financial & Economic Impact 🔹 Total Project Cost: NRs. 618,901,638.89 🔹 Funding Breakdown: ▪ 48.21% – Alternative Energy Promotion Centre (AEPC) ▪ 20.73% – Subsidy ▪ 27.48% – Viability Gap Fund (VGF)"
+        }
+      ]
+    },
+    {
+      "legacyId": 472,
+      "route": "/world-highest-hydro-electricity/",
+      "title": "At a Glance",
+      "templateSource": "472.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-c003a7b elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<h2><span style=\"color: #000000\">Amadablam Mini Hydro Project&nbsp;</span></h2><ul><li><p><span style=\"color: #000000\">📍 <strong>Location:</strong> Khumbu Pasanglhamu Rural Municipality-4, Solukhumbu, Nepal</span></p></li><li><p><span style=\"color: #000000\">🏔️ <strong>Altitude:</strong> Built at over <strong>4,400 m</strong>, among the <strong>highest hydropower projects in the world</strong></span></p></li><li><p><span style=\"color: #000000\">🌊 <strong>River Source:</strong> Cholunche Khola, fed by the Nare Glacier</span></p></li><li><p><span style=\"color: #000000\">⚡ <strong>Installed Capacity:</strong> <strong>911 kW</strong></span></p></li><li><p><span style=\"color: #000000\">🔄 <strong>Turbines:</strong> 2 × 485 kW (Total: 970 kW)</span></p></li><li><p><span style=\"color: #000000\">💡 <strong>Annual Generation:</strong> <strong>6.38 GWh</strong></span></p></li><li><p><span style=\"color: #000000\">⛰️ <strong>Gross Head:</strong> <strong>471.87 m</strong></span></p></li><li><p><span style=\"color: #000000\">💧 <strong>Water Flow:</strong> 0.25 m³/s at Q80%</span></p></li><li><p><span style=\"color: #000000\">🏘️ <strong>Impact:</strong> Delivering clean electricity to <strong>20+ remote Himalayan villages</strong></span></p></li><li><p><span style=\"color: #000000\">🤝 <strong>Support:</strong> Government of Nepal (GoN) &amp; World Bank (WB)</span></p></li><li><p><span style=\"color: #000000\">🌱 <strong>Contribution:</strong> Driving clean energy, sustainable development, and climate resilience in the Everest region.</span></p></li></ul>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Amadablam Mini Hydro Project 📍 Location: Khumbu Pasanglhamu Rural Municipality-4, Solukhumbu, Nepal 🏔️ Altitude: Built at over 4,400 m , among the highest hydropower projects in the world 🌊 River Source: Cholunche Khola, fed by the Nare Glacier ⚡ Installed Capacity: 911 kW 🔄 Turbines: 2 × 485 kW (Total: 970 kW) 💡 Annual Generation: 6.38 GWh ⛰️ Gross Head: 471.87 m 💧 Water Flow: 0.25 m³/s at Q80% 🏘️ Impact: Delivering clean electricity to 20+ remote Himalayan villages 🤝 Support: Government of Nepal (GoN) & World Bank (WB) 🌱 Contribution: Driving clean energy, sustainable development, and climate resilience in the Everest region."
+        }
+      ]
+    },
+    {
+      "legacyId": 283,
+      "route": "/ipo/",
+      "title": "IPO",
+      "templateSource": "283.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-45e205e elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t\n<p class=\"wp-block-paragraph\">Coming Soon</p>\n\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Coming Soon"
+        }
+      ]
+    },
+    {
+      "legacyId": 163,
+      "route": "/team-management/",
+      "title": "Management Team",
+      "templateSource": "163.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-ecba204 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><strong>Surendra Maharjan</strong></span><br><span style=\"color: #000000\">Project Manager/Team Manager</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Surendra Maharjan Project Manager/Team Manager"
+        },
+        {
+          "key": "text-2",
+          "label": "Content section 2",
+          "originalHTML": "<div class=\"elementor-element elementor-element-7a26944 elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><strong><span style=\"color: #000000\">Yuvraj Basnet&nbsp;</span></strong><br><span style=\"color: #000000\">&nbsp;Chief Financial Officer</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Yuvraj Basnet Chief Financial Officer"
+        },
+        {
+          "key": "text-3",
+          "label": "Content section 3",
+          "originalHTML": "<div class=\"elementor-element elementor-element-1b6d2b1 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><strong>&nbsp;Rajeeb Maharjan</strong></span><br><span style=\"color: #000000\">Civil Engineer</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Rajeeb Maharjan Civil Engineer"
+        },
+        {
+          "key": "text-4",
+          "label": "Content section 4",
+          "originalHTML": "<div class=\"elementor-element elementor-element-2c76a7c elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><b>Tseten Jangbu Sherpa&nbsp;<br></b>Electrical Engineer</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Tseten Jangbu Sherpa Electrical Engineer"
+        },
+        {
+          "key": "text-5",
+          "label": "Content section 5",
+          "originalHTML": "<div class=\"elementor-element elementor-element-95fea0a elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><b>&nbsp;Rukesh Maharjan </b>Mechanical Engineer </span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Rukesh Maharjan Mechanical Engineer"
+        },
+        {
+          "key": "text-6",
+          "label": "Content section 6",
+          "originalHTML": "<div class=\"elementor-element elementor-element-37e80d5 elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><strong>&nbsp;Kalpana Dangol</strong></span><br><span style=\"color: #000000\">Environment &amp; Social Safeguard Officer&nbsp;</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Kalpana Dangol Environment & Social Safeguard Officer"
+        },
+        {
+          "key": "text-7",
+          "label": "Content section 7",
+          "originalHTML": "<div class=\"elementor-element elementor-element-9106689 elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><strong><span style=\"color: #000000\">&nbsp;Srijana Sunuwar</span></strong><br><span style=\"color: #000000\">HR Coordinator</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Srijana Sunuwar HR Coordinator"
+        },
+        {
+          "key": "text-8",
+          "label": "Content section 8",
+          "originalHTML": "<div class=\"elementor-element elementor-element-c60496c elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><strong><span style=\"color: #000000\">Mingma Kanchhi Sherpa</span></strong><br><span style=\"color: #000000\">IT Specialist</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Mingma Kanchhi Sherpa IT Specialist"
+        }
+      ]
+    },
+    {
+      "legacyId": 161,
+      "route": "/board-director/",
+      "title": "Board Director",
+      "templateSource": "161.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": [
+        {
+          "key": "text-1",
+          "label": "Content section 1",
+          "originalHTML": "<div class=\"elementor-element elementor-element-4c465df elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; Board of Director Amadablam Mini Hydro Limited&nbsp; (AMHL)</strong></span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Board of Director Amadablam Mini Hydro Limited (AMHL)"
+        },
+        {
+          "key": "text-2",
+          "label": "Content section 2",
+          "originalHTML": "<div class=\"elementor-element elementor-element-c51087b elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p><span style=\"color: #000000\"><strong>Mr. Laxman Adhikari </strong>Chairperson of AMHL</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Mr. Laxman Adhikari Chairperson of AMHL"
+        },
+        {
+          "key": "text-3",
+          "label": "Content section 3",
+          "originalHTML": "<div class=\"elementor-element elementor-element-02dbf9f elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><b><span style=\"color: #000000\">Mr. Chhering Tashi Sherpa</span><br></b><span style=\"color: #000000\">Secretary</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Mr. Chhering Tashi Sherpa Secretary"
+        },
+        {
+          "key": "text-4",
+          "label": "Content section 4",
+          "originalHTML": "<div class=\"elementor-element elementor-element-d7fc57f elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><strong>Mrs. Padma Gurung </strong>&nbsp;Independent Director</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Mrs. Padma Gurung Independent Director"
+        },
+        {
+          "key": "text-5",
+          "label": "Content section 5",
+          "originalHTML": "<div class=\"elementor-element elementor-element-72fe2bf elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><strong>Mr. Phuthundu Sherpa </strong></span><span style=\"color: #000000\">&nbsp;Member</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Mr. Phuthundu Sherpa Member"
+        },
+        {
+          "key": "text-6",
+          "label": "Content section 6",
+          "originalHTML": "<div class=\"elementor-element elementor-element-de6e451 elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><strong>&nbsp;Mr. Tenzing Jangbu Sherpa</strong> &nbsp;</span><span style=\"color: #000000\">Representative from Beyul Hydropower Investment Pvt Ltd.</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Mr. Tenzing Jangbu Sherpa Representative from Beyul Hydropower Investment Pvt Ltd."
+        },
+        {
+          "key": "text-7",
+          "label": "Content section 7",
+          "originalHTML": "<div class=\"elementor-element elementor-element-cfe9a0c elementor-widget__width-initial elementor-widget elementor-widget-text-editor\" data-element_type=\"widget\">\n\t\t\t\t\t\t\t\t\t<p style=\"text-align: center\"><span style=\"color: #000000\"><b>Mrs. Lhakpa Doma Sherpa&nbsp; </b></span><span style=\"color: #000000;font-style: inherit;font-weight: inherit\">&nbsp;Member</span></p>\t\t\t\t\t\t\t\t</div>",
+          "plainText": "Mrs. Lhakpa Doma Sherpa Member"
+        }
+      ]
+    },
+    {
+      "legacyId": 149,
+      "route": "/notices/",
+      "title": "Company Notices",
+      "templateSource": "149.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": []
+    },
+    {
+      "legacyId": 147,
+      "route": "/about-us/",
+      "title": "About Us",
+      "templateSource": "147.html",
+      "status": "published",
+      "provenance": "Reviewed recovered published page",
+      "editableTextBlocks": []
+    }
+  ],
+  "requirements": {
+    "backendSelected": false,
+    "administratorImplemented": false,
+    "privateOriginalsImplemented": false,
+    "newPublicationDateRequired": true,
+    "publicStatus": "published",
+    "datePolicy": "Preserve supplied calendar labels; no automatic calendar conversion or dates inferred from folders.",
+    "viewingPolicy": "No download/print buttons; store private originals separately and generate public derivatives where supported."
+  }
+}

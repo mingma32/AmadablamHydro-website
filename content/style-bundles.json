@@ -1,0 +1,25 @@
+{
+  "groups": [
+    {
+      "sources": [
+        "/assets/styles/ref-103aee58ebed32.css",
+        "/assets/styles/ref-8eac7b6323f449.css",
+        "/assets/styles/ref-5680fd0fd5d5a8.css",
+        "/assets/styles/ref-b1e57ad1529b68.css",
+        "/assets/styles/ref-c8b35a0bb348e5.css"
+      ],
+      "href": "/assets/bundles/base-d60014a5541c87ad.css"
+    },
+    {
+      "sources": [
+        "/assets/main.css",
+        "/assets/viewer.css",
+        "/assets/polish.css",
+        "/assets/refinements.css",
+        "/assets/visual-tidy.css",
+        "/assets/typography.css"
+      ],
+      "href": "/assets/bundles/refinements-09375da690051464.css"
+    }
+  ]
+}

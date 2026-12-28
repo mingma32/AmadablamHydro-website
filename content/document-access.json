@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "legacyDocuments": {
+    "7d10a5e743ea7057": {
+      "title": "AMADABLAM MINI HYDRO LAW AND POLICY",
+      "category": "policy",
+      "accessClass": "PUBLIC_VIEW_ONLY",
+      "approvedExistingPublication": true,
+      "sourcePageIds": [
+        968,
+        513
+      ],
+      "returnURL": "/legal-framework/"
+    },
+    "56e2449c37ce9bcf": {
+      "title": "ESIA Report",
+      "category": "public_assessment",
+      "accessClass": "PUBLIC_VIEW_ONLY",
+      "approvedExistingPublication": true,
+      "sourcePageIds": [
+        968
+      ],
+      "returnURL": "/legal-framework/"
+    }
+  }
+}

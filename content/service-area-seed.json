@@ -1,0 +1,240 @@
+{
+  "title": "Service area and villages",
+  "intro": "<p> World’s Highest Electricity Supply  Amadablam Mini Hydro Limited<br>\n⚡911kW Power Distribution Hydro Subproject</p>",
+  "mapAssetId": "0ef9f4dde40363f8",
+  "mapAlt": "Transmission and distribution map of Amadablam Hydro service villages",
+  "asOf": "",
+  "allocations": [
+    {
+      "label": "1 kW",
+      "items": [
+        "🏘️42 Residential Homes",
+        "🎱3 Recreational Centers",
+        "🛍️4 Retail Shops",
+        "🏨58 Hospitality Units"
+      ]
+    },
+    {
+      "label": "1.5 kW",
+      "items": [
+        "🏠161 Residential homes",
+        "🍽️38 Small Restaurants"
+      ]
+    },
+    {
+      "label": "2.5 kW",
+      "items": [
+        "🏩71 Medium Hotels"
+      ]
+    },
+    {
+      "label": "4.0 kW",
+      "items": [
+        "🏨57 Large Hotels & Resorts",
+        "🏫13 Community Institutions",
+        "🏥2 Healthcare Facilities",
+        "🍞2 Commercial Bakeries"
+      ]
+    }
+  ],
+  "villages": [
+    {
+      "id": "location-0",
+      "name": "Machhermo",
+      "body": "<p><strong>Machermo</strong> is a small yet significant village located in the Khumbu region of eastern Nepal. Situated at an altitude of 4,470 meters, it lies in the Dudh Kosi River valley—just north of Dole and south of Gokyo—immediately below the terminal moraine of the Ngozumpa Glacier, the longest glacier in the Himalayas.</p><p>Machermo serves as a popular acclimatization and resting point for trekkers en route to Mount Everest via the scenic Gokyo Ri trail. The village primarily caters to the tourism industry, featuring a modest cluster of around 13 houses, most of which operate as guesthouses and lodges for visitors.</p><p>The area also benefits from the <strong>Amadablam Hydropower Project</strong>, which plays a vital role in providing sustainable energy to support local livelihoods and tourism infrastructure.</p>",
+      "photoAssetId": "025ba31de742a266",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 9.718,
+      "y": 18.267,
+      "position": 1,
+      "visible": true
+    },
+    {
+      "id": "location-1",
+      "name": "Luza",
+      "body": "<p>Nestled between Dole to the south and Machhermo to the north, <strong>Luza</strong> is a scenic high-altitude village at 4,330 meters. It offers a breathtaking viewpoint of more than seven snow-capped peaks rising above 6,000 meters, making it an ideal location for a peaceful tea break during the Gokyo Valley trek.</p><p>Historically, Luza was known for its active <strong>animal husbandry</strong>, especially during the <strong>Yarchang festival</strong>, when local communities would bring their livestock up from lower altitudes to graze in the summer pastures. This seasonal migration was also a time of gathering and celebration.</p><p>Luza maintains its traditional charm, with 3 operating lodges that serve trekkers, while the remaining houses are primarily used for <strong>cow keeping</strong> during the summer months. The <strong>Amadablam Hydropower Project</strong> has brought reliable electricity to this remote settlement, significantly benefiting the three lodges and supporting the local economy.</p>",
+      "photoAssetId": "a96069dbfd6389b2",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 13.521,
+      "y": 29.755,
+      "position": 2,
+      "visible": true
+    },
+    {
+      "id": "location-2",
+      "name": "Dole",
+      "body": "<p>Dole photo unavailable in the supplied backup.</p><p>Dole is a small yet captivating village located at an altitude of 4,038 meters in Nepal’s Khumbu region. Traditionally used as a seasonal grazing site for yaks, Dole has evolved into a popular acclimatization stop for trekkers on their way to Gokyo Lake</p><p>The village hosts several lodges and guesthouses, offering rest and hospitality to travelers amidst breathtaking mountain views and the warm culture of the Sherpa community.</p><p>The <strong>Amadablam Mini Hydropower Project</strong> is proud to support Dole by providing reliable, clean energy to <strong>14 households and lodges</strong></p>",
+      "photoAssetId": "",
+      "photoAlt": "Dole",
+      "x": 17.746,
+      "y": 43.126,
+      "position": 3,
+      "visible": true
+    },
+    {
+      "id": "location-3",
+      "name": "Phortse",
+      "body": "<p>Phortse is a charming and culturally rich village located at an elevation of 3,840 meters in the Khumbu region of Nepal. Unlike many settlements along the main trekking routes, Phortse lies slightly off the beaten path. The village offers a scenic high-altitude trail connection to Pangboche, providing stunning views across the valley—an excellent alternative to the standard Tengboche route for trekkers seeking a quieter, more authentic experience.</p><p>The <strong>Amadablam Mini Hydropower Project</strong> currently supplies <strong>clean, sustainable electricity to 106 households</strong> in Phortse</p>",
+      "photoAssetId": "8296a2a932129435",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 30.704,
+      "y": 67.232,
+      "position": 4,
+      "visible": true
+    },
+    {
+      "id": "location-4",
+      "name": "Phungi Thenga",
+      "body": "<p>Phungi Thenga is a peaceful village located in the Everest region of Nepal, along the well-traveled trekking route between <strong>Namche Bazaar and Tengboche</strong>. Nestled at the base of a lush valley beside the <strong>Dudh Koshi River</strong>, the area is renowned for its beautiful rhododendron forests and as a natural habitat for the <strong>Himalayan Griffon vulture</strong>, adding to its ecological and scenic significance.</p><p>The <strong>Amadablam Mini Hydropower Project</strong> is proud to support 9<strong>&nbsp;households in Phungi Thenga</strong> by providing clean, reliable electricity.</p>",
+      "photoAssetId": "5578fc4adb790740",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 23.099,
+      "y": 85.687,
+      "position": 5,
+      "visible": true
+    },
+    {
+      "id": "location-5",
+      "name": "Tengboche",
+      "body": "<p>Tengboche is a culturally and spiritually significant village located in the <strong>Khumbu Pasanglhamu Rural Municipality</strong> of <strong>Koshi Province</strong>, Nepal, at an elevation of <strong>3,867 meters</strong>. It is best known as the home of the historic <strong>Tengboche Monastery</strong>, the largest Buddhist gompa in the Khumbu region, originally established in <strong>1923</strong>.</p><p>Located within <strong>Sagarmatha National Park</strong>, a <strong>UNESCO World Heritage Site</strong>, Tengboche is an important spiritual and cultural center for the local Sherpa community and a revered stop for trekkers heading toward Everest Base Camp. The village also offers breathtaking views of Himalayan peaks including <strong>Ama Dablam</strong>, <strong>Everest</strong>, and <strong>Lhotse</strong>.</p><p>The <strong>Amadablam Mini Hydropower Project</strong> is proud to play a role in supporting 7 houses in&nbsp; this heritage village, by providing <strong>clean, reliable electricity</strong> to the <strong>monastery and surrounding households.</strong> The project helps sustain&nbsp; the daily life of residents and the preservation of an important religious and cultural landmark in the Everest region.</p>",
+      "photoAssetId": "c36cc8609f835637",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 38.028,
+      "y": 81.356,
+      "position": 6,
+      "visible": true
+    },
+    {
+      "id": "location-6",
+      "name": "Debuche",
+      "body": "<p>Debuche is a tranquil and culturally rich village located between <strong>Tengboche</strong> and <strong>Pangboche</strong> in the Khumbu region. Nestled amidst dense <strong>rhododendron forests</strong> and accompanied by the soothing sounds of chirping birds, Debuche stands out as a serene and spiritually significant landmark.</p><p>The village is best known for the <strong>Debuche Nunnery</strong>, one of the few Buddhist monasteries in the region dedicated to <strong>female monks (nuns)</strong>. This sacred site holds deep cultural and religious importance for the Sherpa community and visitors alike.</p><p>The <strong>Amadablam Mini Hydropower Project</strong> is proud to support 9 houses in Debuche by providing <strong>clean and reliable electricity</strong>, contributing to the preservation of its spiritual institutions and improving the quality of life for its residents.</p>",
+      "photoAssetId": "bab946706824d540",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 44.085,
+      "y": 77.401,
+      "position": 7,
+      "visible": true
+    },
+    {
+      "id": "location-7",
+      "name": "Upper Pangboche",
+      "body": "<p>Upper Pangboche is a culturally significant Sherpa village located at an elevation of <strong>3,985 meters</strong> in the Khumbu region. It is best known for the historic <strong>Lama Sangwa Dorje Gompa</strong>, one of the <strong>oldest monasteries in the region</strong>, deeply rooted in Sherpa spiritual tradition. This sacred site continues to serve as a center for Buddhist practice, heritage, and community gatherings.</p><p>The <strong>Amadablam Mini Hydropower Project</strong> plays a vital role in supporting 51 houses this high-altitude community by providing <strong>clean and sustainable electricity</strong>.</p>",
+      "photoAssetId": "2a19f0dadf0300e6",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 51.549,
+      "y": 67.232,
+      "position": 8,
+      "visible": true
+    },
+    {
+      "id": "location-8",
+      "name": "Lower Pangboche",
+      "body": "<p>Lower Pangboche is famous for&nbsp; main route to Mt. Everest, The village is situated at an elevation of 3,985 meters above sea level. Additionally, the Amadablam Mini Hydro project benefits 51 houses in the local community.</p>",
+      "photoAssetId": "265b33c40e0745dc",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 53.803,
+      "y": 72.316,
+      "position": 9,
+      "visible": true
+    },
+    {
+      "id": "location-9",
+      "name": "Shomare",
+      "body": "<p>Shomare is a small, tranquil village located at an elevation of <strong>4,038 meters</strong> in the Khumbu region of Nepal. Surrounded by majestic mountain landscapes, it serves as a popular <strong>lunch stop for trekkers</strong> heading toward <strong>Dingboche</strong> and higher Himalayan destinations.</p><p>&nbsp;The <strong>Amadablam Mini Hydropower Project</strong> proudly supports <strong>19 households in Shomare</strong> with access to <strong>clean and reliable electricity</strong>, contributing to improved living standards and sustainable local development in this high-altitude settlement.</p>",
+      "photoAssetId": "58b5ead8d312f82f",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 61.831,
+      "y": 63.842,
+      "position": 10,
+      "visible": true
+    },
+    {
+      "id": "location-10",
+      "name": "Pheriche",
+      "body": "<p>Pheriche is a beautiful highland village situated at an elevation of 4,371 meters above sea level. Once primarily a farming community growing potatoes and buckwheat and raising yaks, the village has evolved with tourism—many locals now work as guides and yak drivers during the trekking season. Pheriche is also an important acclimatization stop for trekkers and climbers on their way to Mt. Everest Base Camp. Amadablam Mini Hydro Project is proud to support 35&nbsp; households for enhancing the quality of life for both residents and visitors.</p>",
+      "photoAssetId": "4d03bc85b04294c3",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 69.155,
+      "y": 46.139,
+      "position": 11,
+      "visible": true
+    },
+    {
+      "id": "location-11",
+      "name": "Dingboche",
+      "body": "<p>Dingboche is a beautiful valley located at an elevation of 4,410 meters above sea level. Known as one of the oldest settlements of the Sherpa people, it holds deep cultural and religious significance, once serving as a residence for many enlightened lamas. Traditionally famous for its wheat and potato farming, Dingboche has transformed over time into a bustling village with large hotels catering to trekkers and climbers. The Amadablam Mini Hydro Project is proud for benefiting 86 household both the local community and the growing tourism industry.</p>",
+      "photoAssetId": "1b4eb305307b3f1e",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 74.507,
+      "y": 46.516,
+      "position": 12,
+      "visible": true
+    },
+    {
+      "id": "location-12",
+      "name": "Thukla",
+      "body": "<p>Thukla is a small beautiful village located along the trail to Lobuche, often serving as a lunch stop for trekkers heading towards Everest Base Camp. Thukla hosts 2 large lodges that cater to visitors in the region. The Amadablam Mini Hydro Project is&nbsp; proud to support this area.</p>",
+      "photoAssetId": "0e07ee6e3ab864dd",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 58.451,
+      "y": 16.573,
+      "position": 13,
+      "visible": true
+    },
+    {
+      "id": "location-13",
+      "name": "Laboche",
+      "body": "<p>Lobuche is a small yet stunning village nestled in the high Himalayas, located near the&nbsp; second final stretch of the trek to Everest Base Camp. It serves as a key overnight stop for trekkers and climbers preparing to reach the base of the world’s highest peak. Lobuche plays an important role in the region’s trekking route. The Amadablam Mini Hydro Project will benefit 6 houses in this village, bringing much-needed clean and sustainable electricity to support both the local community and the growing needs of high-altitude tourism.</p>",
+      "photoAssetId": "725467f5751142f4",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 55.915,
+      "y": 4.896,
+      "position": 14,
+      "visible": true
+    },
+    {
+      "id": "location-14",
+      "name": "Chukung",
+      "body": "<p>Chhukung is a small&nbsp; beautiful village situated at an elevation of 5,546 meters above sea level. Surrounded by majestic peaks, it serves as a popular stop for trekkers and climbers heading toward Island Peak and other high-altitude adventures.&nbsp; The Amadablam Mini Hydro Project is proud to benefit 12 households in Chhukung, providing clean and reliable electricity that will improve living conditions and help strengthen local tourism services.</p>",
+      "photoAssetId": "368466cb5a5b73e6",
+      "photoAlt": "Amadablam Hydro photograph",
+      "x": 90.845,
+      "y": 40.113,
+      "position": 15,
+      "visible": true
+    },
+    {
+      "id": "location-15",
+      "name": "Lawishysa",
+      "body": "<p>Lawishysa is a small and beautiful village located between Phugi Thenga and Sanasa. It is a popular stop for tea and snacks among trekkers on their return journey. The Amadablam Mini Hydro Project benefits 12 houses in this village.</p>",
+      "photoAssetId": "",
+      "photoAlt": "Lawishysa",
+      "x": 9.859,
+      "y": 78.719,
+      "position": 16,
+      "visible": true
+    },
+    {
+      "id": "location-16",
+      "name": "Tashinga",
+      "body": "<p>About three decades ago, Tashinga was a popular winter destination for the people of Khunde and Khumjung. This beautiful lowland area in the Khumbu region is known for its favorable climate, where many vegetables are grown. Today, 12 houses in Tashinga benefit from the Amadablam Mini Hydro Project.</p>",
+      "photoAssetId": "",
+      "photoAlt": "Tashinga",
+      "x": 15.493,
+      "y": 79.096,
+      "position": 17,
+      "visible": true
+    },
+    {
+      "id": "location-17",
+      "name": "Mingbo",
+      "body": "<p>Mingbo, also known as Amadablam Base Camp, is a beautiful place situated at an elevation of 4,530 meters&nbsp; from sea level. For climbers aiming to summit Amadablam, it serves as the gateway. 3 houses in Mingbo will be benefitted&nbsp; from the Amadablam Mini Hydro Limited project.</p>",
+      "photoAssetId": "",
+      "photoAlt": "Mingbo",
+      "x": 90,
+      "y": 63.277,
+      "position": 18,
+      "visible": true
+    }
+  ]
+}

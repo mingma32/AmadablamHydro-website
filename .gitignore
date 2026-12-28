@@ -1,0 +1,47 @@
+node_modules/
+dist/
+artifacts/
+*.log
+.env
+.env.*
+!.env.example
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+scripts/inspect-*.mjs
+scripts/import-reference.mjs
+
+.local/
+cms/site/assets/
+cms/site/config-local.php
+storage/
+
+# Actual production configuration stays outside source control.
+deployment.php
+secrets.json
+!deployment/private/deployment.example.php
+
+!scripts/inspect-rendered-security.mjs
+
+# Source-only repository: private runtime and recovery material
+/cms/
+/public/media/
+/originals/
+/previews/
+/backups/
+*.sqlite
+*.sqlite3
+*.db
+*.7z
+*.rar
+*.pptx
+*.pdf
+
+# Provider metadata, generated deployments and private settings
+.vercel/
+vercel-origin-secret

@@ -1,0 +1,30 @@
+{
+  "name": "amadablam-hydro-standalone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone reconstruction of the Amadablam Hydro website; no WordPress runtime.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve-cms.mjs",
+    "preview": "node scripts/serve-cms.mjs",
+    "check": "node scripts/check.mjs",
+    "preview:reference": "node scripts/serve.mjs",
+    "check:cms": "node scripts/check-cms.mjs",
+    "check:pages": "node scripts/check-cms-pages.mjs",
+    "build:assets": "node scripts/build-style-bundles.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "6.0.0",
+    "@fontsource-variable/noto-sans-devanagari": "6.0.0",
+    "@fortawesome/free-brands-svg-icons": "7.3.1",
+    "@sbmdkl/nepali-date-converter": "2.0.5",
+    "parse5": "8.1.1",
+    "pdfjs-dist": "6.5.438",
+    "postcss": "8.5.35",
+    "trix": "2.1.21"
+  }
+}

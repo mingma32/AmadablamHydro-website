@@ -1,0 +1,75 @@
+{
+  "home": {
+    "title": "Homepage slider",
+    "slides": [
+      {
+        "id": "slide-f34bbb391ceb",
+        "photoAssetId": "a8f11aa22b98f363",
+        "alt": "Amadablam Hydro project photograph 1",
+        "caption": "",
+        "position": 1,
+        "visible": true,
+        "fit": "cover"
+      },
+      {
+        "id": "slide-88c77372dbcc",
+        "photoAssetId": "b03da035ba2662bd",
+        "alt": "Amadablam Hydro project photograph 2",
+        "caption": "",
+        "position": 2,
+        "visible": true,
+        "fit": "cover"
+      },
+      {
+        "id": "slide-449a0b352ce2",
+        "photoAssetId": "a55a01864d591f47",
+        "alt": "Amadablam Hydro project photograph 3",
+        "caption": "",
+        "position": 3,
+        "visible": true,
+        "fit": "cover"
+      },
+      {
+        "id": "slide-7aed979372ef",
+        "photoAssetId": "78f3b463b38082bd",
+        "alt": "Amadablam Hydro project photograph 4",
+        "caption": "",
+        "position": 4,
+        "visible": true,
+        "fit": "cover"
+      }
+    ]
+  },
+  "at-a-glance": {
+    "title": "At a Glance photo slider",
+    "slides": [
+      {
+        "id": "slide-104dbc319ce5",
+        "photoAssetId": "4d2a032f5a11a07d",
+        "alt": "Amadablam Hydro project photograph 1",
+        "caption": "",
+        "position": 1,
+        "visible": true,
+        "fit": "cover"
+      },
+      {
+        "id": "slide-978946cf466f",
+        "photoAssetId": "53233e10d4062889",
+        "alt": "Amadablam Hydro project photograph 2",
+        "caption": "",
+        "position": 2,
+        "visible": true,
+        "fit": "cover"
+      },
+      {
+        "id": "slide-0e34fdcfed53",
+        "photoAssetId": "8e2ec717313c8c04",
+        "alt": "Amadablam Hydro project photograph 3",
+        "caption": "",
+        "position": 3,
+        "visible": true,
+        "fit": "cover"
+      }
+    ]
+  }
+}

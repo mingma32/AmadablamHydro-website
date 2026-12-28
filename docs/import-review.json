@@ -1,0 +1,60 @@
+{
+  "pages": 24,
+  "assets": 872,
+  "issues": [
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/royal-elementor-addons/assets/css/lib/lightgallery/img/vimeo-play.png"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/royal-elementor-addons/assets/css/lib/lightgallery/img/vimeo-play.png"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/royal-elementor-addons/assets/css/lib/lightgallery/img/video-play.png"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/royal-elementor-addons/assets/css/lib/lightgallery/img/youtube-play.png"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/royal-elementor-addons/assets/css/lib/lightgallery/img/youtube-play.png"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/wpforms-lite/assets/pro/images/times-solid-white.svg"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/wpforms-lite/assets/pro/images/camera-video.svg"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/wpforms-lite/assets/images/crop.svg"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/wpforms-lite/assets/pro/images/camera-rotate.svg"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/wpforms-lite/assets/pro/images/camera.svg"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/wpforms-lite/assets/pro/images/crop.svg"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/wpforms-lite/assets/pro/images/cancel.svg"
+    },
+    {
+      "type": "missing-reference-asset",
+      "path": "/wp-content/plugins/wpforms-lite/assets/pro/images/trash.svg"
+    }
+  ],
+  "heldDocumentsExcluded": 6,
+  "sourceFormat": "Reviewed rendered HTML and static assets, parsed as inert data. No source scripts copied or executed."
+}

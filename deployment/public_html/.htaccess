@@ -1,0 +1,20 @@
+# Apache/LiteSpeed staging rules. Validate on the actual hosting plan before launch.
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+RewriteEngine On
+
+# Route every request through the application allowlist, including static assets.
+# The public directory contains no CMS, private storage, credentials or uploads.
+RewriteRule ^index\.php$ - [L]
+RewriteRule ^ index.php [END,QSA]
+
+<FilesMatch "^(?:\.|.*\.(?:ini|env|sql|log|bak|zip|json|map)$)">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # Indexing policy is controlled by the application; defaults remain noindex.
+</IfModule>

@@ -1,0 +1,20 @@
+import fs from 'node:fs';import path from 'node:path';import {parse} from 'parse5';import {previewRouter,startPreview} from './serve-vercel-preview.mjs';
+const prepared=JSON.parse(fs.readFileSync('.local/vercel/prepared-previews.json','utf8')),results=[];
+const local='http://snapshot.local';
+for(const [name,item] of Object.entries(prepared)){
+ const route=previewRouter(item.directory),report=JSON.parse(fs.readFileSync(path.join(item.directory,'PREVIEW-REPORT.json'),'utf8')),failures=[];let references=0;
+ const check=(ok,why)=>{if(!ok)failures.push(why);};
+ for(const record of report.records){const r=route(record.key);check(r.status===(record.status||200),'Exported response failed: '+record.key);if(record.file)check(r.file!==null,'Response file missing: '+record.key);}
+ function verifyURL(raw,parent,{resource=false}={}){if(!raw||raw.startsWith('#'))return;let u;try{u=new URL(raw,local+parent);}catch{return;}if(u.origin!==local)return;references++;let r=route(u.pathname+u.search);for(let n=0;n<5&&[301,302,303,307,308].includes(r.status);n++){u=new URL(r.headers.Location,u);r=route(u.pathname+u.search);}const pending=name==='light'&&['/document/','/download-document/'].includes(u.pathname)&&r.status===503;check(r.status===200||(!resource&&pending),'Broken '+(resource?'resource':'link')+': '+parent+' -> '+u.pathname+u.search);}
+ for(const record of report.records.filter(r=>r.type==='text/html')){
+  const html=fs.readFileSync(path.join(item.directory,'.vercel/output/static',record.file),'utf8');check(!/<input\b[^>]*type=["']?password/i.test(html),'Authentication form exported');check(!/href=["']\/admin\//i.test(html),'Public admin navigation exported');
+  function walk(n){const a=Object.fromEntries((n.attrs||[]).map(a=>[a.name,a.value]));if(n.tagName==='a')verifyURL(a.href,record.key);if(['img','script','source'].includes(n.tagName))verifyURL(a.src,record.key,{resource:true});if(n.tagName==='link'&&['stylesheet','preload','icon'].includes(a.rel))verifyURL(a.href,record.key,{resource:true});for(const c of n.childNodes||[])walk(c);}walk(parse(html));
+ }
+ for(const p of ['/app/bootstrap.php','/.git/config','/.local/secrets.json','/storage/originals/test.pdf','/owner-setup/','/api/document?id=0000000000000000'])check(route(p).status===404,'Private route was not denied: '+p);
+ const ids=JSON.parse(fs.readFileSync('.local/security-review/http-fixtures.json','utf8')).privateIds;for(const id of ids){check(route('/api/document?id='+id).status===404,'Private manifest exposed');check(route('/view-media/'+id+'/image').status===404,'Private image exposed');}
+ check(route('/admin/','POST').status===503,'Preview must not accept owner credentials');check(!/password/i.test(fs.readFileSync(route('/admin/').file,'utf8').match(/<input[^>]*>/gi)?.join('')||''),'Preview dashboard contains a credential field');
+ const {server,origin}=await startPreview(item.directory);try{for(const p of ['/','/projects/','/gallery/','/admin/','/api/document?id=0000000000000000']){const expected=route(p).status;const r=await fetch(origin+p,{redirect:'manual'});await r.arrayBuffer();check(r.status===expected,'Local HTTP status differs: '+p);check(r.headers.get('x-robots-tag')?.includes('noindex'),'Local HTTP indexing restriction missing');}}finally{await new Promise(resolve=>server.close(resolve));}
+ check(item.routingRules<1024,'Too many routing rules');if(name==='light')check(item.bytes<100_000_000,'Pages-and-photos preview exceeds Hobby upload budget');
+ results.push({mode:name,htmlPages:report.records.filter(r=>r.type==='text/html').length,exportedResponses:report.records.length,internalReferencesChecked:references,privateAssetIdsDenied:ids.length,bytes:item.bytes,routingRules:item.routingRules,failures});
+}
+const out={at:new Date().toISOString(),providerDeploymentVerified:false,localChecks:results};fs.writeFileSync('.local/vercel/preview-check.json',JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,2));if(results.some(r=>r.failures.length))process.exitCode=1;

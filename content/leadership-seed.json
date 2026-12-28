@@ -1,0 +1,170 @@
+{
+  "board-members": {
+    "title": "Board Director",
+    "route": "/board-director/",
+    "intro": "<p>Board of Director Amadablam Mini Hydro Limited (AMHL)</p>",
+    "members": [
+      {
+        "id": "board-members-0",
+        "name": "Mr. Laxman Adhikari",
+        "role": "Chairperson of AMHL",
+        "biography": "",
+        "photoAssetId": "18728e8842fe4a1e",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 1,
+        "group": "lead",
+        "visible": true
+      },
+      {
+        "id": "board-members-1",
+        "name": "Mr. Chhering Tashi Sherpa",
+        "role": "Secretary",
+        "biography": "",
+        "photoAssetId": "aa52002017f33936",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 2,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "board-members-2",
+        "name": "Mrs. Padma Gurung",
+        "role": "Independent Director",
+        "biography": "",
+        "photoAssetId": "3d220c6d22ad2a8d",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 3,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "board-members-3",
+        "name": "Mr. Phuthundu Sherpa",
+        "role": "Member",
+        "biography": "",
+        "photoAssetId": "4b796512195860aa",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 4,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "board-members-4",
+        "name": "Mr. Tenzing Jangbu Sherpa",
+        "role": "Representative from Beyul Hydropower Investment Pvt Ltd.",
+        "biography": "",
+        "photoAssetId": "e7c530525ad429b9",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 5,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "board-members-5",
+        "name": "Mrs. Lhakpa Doma Sherpa",
+        "role": "Member",
+        "biography": "",
+        "photoAssetId": "db30e6490ca1e599",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 6,
+        "group": "members",
+        "visible": true
+      }
+    ]
+  },
+  "management-team": {
+    "title": "Management Team",
+    "route": "/team-management/",
+    "intro": "",
+    "members": [
+      {
+        "id": "management-team-0",
+        "name": "Surendra Maharjan",
+        "role": "Project Manager/Team Manager",
+        "biography": "",
+        "photoAssetId": "a9fb74840298b5a7",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 1,
+        "group": "lead",
+        "visible": true
+      },
+      {
+        "id": "management-team-1",
+        "name": "Yuvraj Basnet",
+        "role": "Chief Financial Officer",
+        "biography": "",
+        "photoAssetId": "fe78fadc713967cd",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 2,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "management-team-2",
+        "name": "Rajeeb Maharjan",
+        "role": "Civil Engineer",
+        "biography": "",
+        "photoAssetId": "ba705956877b9350",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 3,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "management-team-3",
+        "name": "Tseten Jangbu Sherpa",
+        "role": "Electrical Engineer",
+        "biography": "",
+        "photoAssetId": "680984d30bbf94e1",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 4,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "management-team-4",
+        "name": "Rukesh Maharjan",
+        "role": "Mechanical Engineer",
+        "biography": "",
+        "photoAssetId": "66639f29460abd8e",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 5,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "management-team-5",
+        "name": "Kalpana Dangol",
+        "role": "Environment & Social Safeguard Officer",
+        "biography": "",
+        "photoAssetId": "85b11239027e5c9d",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 6,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "management-team-6",
+        "name": "Srijana Sunuwar",
+        "role": "HR Coordinator",
+        "biography": "",
+        "photoAssetId": "b9bbd4d1be5d3c8e",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 7,
+        "group": "members",
+        "visible": true
+      },
+      {
+        "id": "management-team-7",
+        "name": "Mingma Kanchhi Sherpa",
+        "role": "IT Specialist",
+        "biography": "",
+        "photoAssetId": "86084818449f4215",
+        "photoAlt": "Amadablam Hydro photograph",
+        "position": 8,
+        "group": "support",
+        "visible": true
+      }
+    ]
+  }
+}

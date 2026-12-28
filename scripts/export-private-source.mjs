@@ -1,0 +1,9 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const destination=process.argv[2];if(!destination)throw new Error('Provide a new, empty local export folder.');
+const target=path.resolve(destination);if(fs.existsSync(target)&&fs.readdirSync(target).length)throw new Error('The destination must be new or empty.');fs.mkdirSync(target,{recursive:true});
+for(const dir of ['app','content','src','scripts','docs','deployment','vendor'])if(fs.existsSync(dir))fs.cpSync(dir,path.join(target,dir),{recursive:true,filter:file=>!/(?:^|[\\/])(?:\.git|\.local|node_modules|storage)(?:[\\/]|$)/.test(file)&&!/[\\/](?:\.env(?:\..*)?|config-local\.php)$/.test(file)});
+fs.mkdirSync(path.join(target,'public/assets'),{recursive:true});fs.cpSync('public/assets',path.join(target,'public/assets'),{recursive:true});
+for(const file of fs.readdirSync('.'))if(/\.md$/i.test(file)||['package.json','package-lock.json','.gitignore'].includes(file))fs.copyFileSync(file,path.join(target,file));
+fs.writeFileSync(path.join(target,'SOURCE-EXPORT.md'),'# Source-only private repository preparation\n\nThis export intentionally excludes Git history, public/media, original PDFs/photos, database exports, CMS runtime, passwords, sessions, .local, storage and backups. Use a fresh PRIVATE GitHub repository for this source, not the recovery checkout’s historical Git objects. Content and private media must be restored separately from an owner recovery archive. No remote has been configured and nothing has been uploaded.\n');
+const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(d=>d.isDirectory()?walk(path.join(dir,d.name)):[path.join(dir,d.name)]);const files=walk(target);if(files.some(file=>/\.(?:pdf|pptx|sql|zip|7z|rar)$/i.test(file)))throw new Error('Unexpected document/archive found in source export.');console.log(JSON.stringify({destination:target,files:files.length,privateOriginalsIncluded:false,credentialsIncluded:false,uploaded:false},null,2));
